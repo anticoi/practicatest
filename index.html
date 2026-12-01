@@ -3,795 +3,938 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practicatest Clase B - Examen Local</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Practicatest Local — Menú completo Clase B</title>
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
 <style>
-body { background: #f5f5f5; padding-bottom: 60px; }
-.card { margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
-.test_simple { list-style: none; padding: 0; }
-.test_simple li { padding: 12px 16px; margin-bottom: 6px; border: 1px solid #dee2e6; border-radius: 6px; cursor: pointer; background: #fff; transition: all .15s; }
-.test_simple li:hover { background: #e9ecef; }
-.test_simple li.active { background: #cfe2ff; border-color: #0d6efd; font-weight: 600; }
-.test_simple li.passq { background: #d1e7dd; border-color: #198754; }
-.test_simple li.failq { background: #f8d7da; border-color: #dc3545; }
-.test_simple li.warq { background: #fff3cd; border-color: #ffc107; }
-.msg_test { margin-left: 8px; font-size: .85rem; }
-.watermarked img { max-width: 100%; border-radius: 6px; }
-#progress-bar { position: sticky; top: 0; z-index: 1000; background: #fff; padding: 10px 0; border-bottom: 1px solid #dee2e6; }
-#progress-bar ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; padding: 0; margin: 0; }
-#progress-bar li { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e9ecef; font-size: .8rem; font-weight: 600; }
-#progress-bar li.passq { background: #198754; color: #fff; }
-#progress-bar li.failq { background: #dc3545; color: #fff; }
+:root {
+  --bg: #eef3f9;
+  --panel: rgba(255,255,255,.9);
+  --panel-solid: #ffffff;
+  --ink: #111827;
+  --muted: #667085;
+  --line: rgba(148,163,184,.32);
+  --primary: #2563eb;
+  --primary-dark: #1e3a8a;
+  --cyan: #0891b2;
+  --violet: #7c3aed;
+  --green: #059669;
+  --amber: #d97706;
+  --rose: #e11d48;
+  --shadow: 0 24px 70px rgba(15,23,42,.12);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 5%, rgba(37,99,235,.12), transparent 30%),
+    radial-gradient(circle at 92% 20%, rgba(124,58,237,.10), transparent 32%),
+    var(--bg);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+.icon {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: 0 0 auto;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: white;
+  padding: 42px 0 96px;
+  background:
+    linear-gradient(135deg, rgba(5,15,38,.98), rgba(30,58,138,.96) 48%, rgba(37,99,235,.9)),
+    #111827;
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  right: -170px;
+  top: -240px;
+  background: radial-gradient(circle, rgba(34,211,238,.28), transparent 62%);
+}
+.hero .container { position: relative; z-index: 1; }
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 42px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #dff6ff;
+  background: linear-gradient(135deg, rgba(34,211,238,.24), rgba(255,255,255,.10));
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: inset 0 1px rgba(255,255,255,.18);
+}
+.environment-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  color: #d1fae5;
+  background: rgba(5,150,105,.18);
+  border: 1px solid rgba(110,231,183,.22);
+  font-weight: 750;
+  font-size: .88rem;
+}
+.pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 0 5px rgba(52,211,153,.14);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) 380px;
+  gap: 30px;
+  align-items: end;
+}
+.kicker {
+  color: #93c5fd;
+  font-size: .78rem;
+  font-weight: 900;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: 12px 0 16px;
+  font-size: clamp(2.6rem, 5vw, 5rem);
+  line-height: .92;
+  letter-spacing: -.065em;
+  max-width: 800px;
+}
+.hero-copy {
+  color: rgba(226,232,240,.84);
+  font-size: 1.08rem;
+  line-height: 1.7;
+  max-width: 760px;
+  margin: 0;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-weight: 850;
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary {
+  color: #0f172a;
+  background: white;
+  box-shadow: 0 12px 28px rgba(255,255,255,.12);
+}
+.btn-outline {
+  color: white;
+  border: 1px solid rgba(255,255,255,.28);
+  background: rgba(255,255,255,.06);
+}
+.hero-card {
+  position: relative;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 26px;
+  background: linear-gradient(180deg, rgba(255,255,255,.13), rgba(255,255,255,.07));
+  box-shadow: 0 28px 80px rgba(0,0,0,.22);
+  backdrop-filter: blur(18px);
+}
+.hero-card-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #bfdbfe;
+  font-weight: 800;
+  font-size: .82rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.hero-number {
+  margin: 12px 0 3px;
+  font-size: 4rem;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -.07em;
+}
+.hero-card p { color: rgba(226,232,240,.78); margin: 0; line-height: 1.55; }
+.hero-mini {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 22px;
+}
+.mini-stat {
+  padding: 12px;
+  border-radius: 16px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.10);
+}
+.mini-stat b { display: block; font-size: 1.25rem; }
+.mini-stat span { color: rgba(226,232,240,.66); font-size: .78rem; }
+.stats-strip {
+  position: relative;
+  z-index: 3;
+  margin-top: -58px;
+  margin-bottom: 28px;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 14px;
+}
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255,255,255,.88);
+  box-shadow: 0 18px 45px rgba(15,23,42,.09);
+  backdrop-filter: blur(14px);
+}
+.stat-icon, .icon-chip {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 15px;
+  flex: 0 0 auto;
+}
+.stat-icon { width: 48px; height: 48px; }
+.stat-card b { display: block; font-size: 1.55rem; letter-spacing: -.04em; }
+.stat-card span { color: var(--muted); font-size: .88rem; }
+.tone-blue { color: var(--primary); background: #dbeafe; }
+.tone-violet { color: var(--violet); background: #ede9fe; }
+.tone-green { color: var(--green); background: #d1fae5; }
+.tone-amber { color: var(--amber); background: #fef3c7; }
+.tone-cyan { color: var(--cyan); background: #cffafe; }
+.tone-rose { color: var(--rose); background: #ffe4e6; }
+.app-layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0,1fr);
+  gap: 26px;
+  align-items: start;
+  padding-bottom: 56px;
+}
+.sidebar {
+  position: sticky;
+  top: 20px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(16px);
+}
+.sidebar-head {
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(248,250,252,.95), rgba(255,255,255,.68));
+}
+.sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+.search-box { position: relative; }
+.search-box .icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  color: #94a3b8;
+}
+.search-input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  outline: none;
+  padding: 0 12px 0 40px;
+  color: var(--ink);
+  background: white;
+  font: inherit;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.search-input:focus { border-color: rgba(37,99,235,.55); box-shadow: 0 0 0 4px rgba(37,99,235,.12); }
+.side-nav { padding: 12px; }
+.nav-section-label {
+  margin: 12px 10px 8px;
+  color: #94a3b8;
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px;
+  border-radius: 14px;
+  color: #334155;
+  font-weight: 760;
+  transition: background .14s ease, color .14s ease;
+}
+.side-link:hover { color: var(--primary-dark); background: #eff6ff; }
+.side-link .icon { width: 19px; height: 19px; color: #64748b; }
+.side-link:hover .icon { color: var(--primary); }
+.side-link small { margin-left: auto; color: #94a3b8; font-weight: 850; }
+.sidebar-note {
+  margin: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  color: #7c2d12;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  font-size: .86rem;
+  line-height: 1.45;
+}
+.content { min-width: 0; }
+.notice {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 24px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid #fde68a;
+  background: linear-gradient(135deg, #fffbeb, #fff7ed);
+  box-shadow: 0 10px 28px rgba(217,119,6,.08);
+}
+.notice .icon { width: 24px; height: 24px; color: var(--amber); }
+.notice strong { display: block; margin-bottom: 4px; }
+.notice p { margin: 0; color: #7c2d12; line-height: 1.55; }
+.section {
+  margin-bottom: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow);
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 24px;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(90deg, rgba(37,99,235,.06), transparent 52%),
+    linear-gradient(180deg, #fff, #fbfdff);
+}
+.section-title-wrap {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.section-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+}
+.section-head h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.035em; }
+.section-head p { margin: 6px 0 0; color: var(--muted); line-height: 1.55; }
+.count-pill {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: var(--primary-dark);
+  background: #dbeafe;
+  font-size: .82rem;
+  font-weight: 900;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+.grid.two { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.card-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 178px;
+  padding: 18px;
+  overflow: hidden;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card-link:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(37,99,235,.8), rgba(34,211,238,.55), transparent);
+  opacity: 0;
+  transition: opacity .18s ease;
+}
+.card-link:hover {
+  transform: translateY(-3px);
+  border-color: rgba(37,99,235,.38);
+  box-shadow: 0 20px 42px rgba(37,99,235,.13);
+}
+.card-link:hover:before { opacity: 1; }
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.icon-chip { width: 42px; height: 42px; }
+.icon-chip .icon { width: 21px; height: 21px; }
+.arrow-chip {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #94a3b8;
+  background: #f8fafc;
+  transition: color .16s ease, background .16s ease, transform .16s ease;
+}
+.arrow-chip .icon { width: 17px; height: 17px; }
+.card-link:hover .arrow-chip { color: white; background: var(--primary); transform: translateX(2px); }
+.card-title { font-size: 1rem; font-weight: 900; line-height: 1.32; letter-spacing: -.015em; }
+.card-desc { flex: 1; margin-top: 7px; color: var(--muted); font-size: .92rem; line-height: 1.52; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 15px; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: .72rem;
+  font-weight: 900;
+}
+.badge.local { color: #047857; background: #d1fae5; }
+.badge.pdf { color: #1d4ed8; background: #dbeafe; }
+.badge.video, .badge.external { color: #6d28d9; background: #ede9fe; }
+.badge.warning { color: #b45309; background: #fef3c7; }
+.pintana-panel {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  gap: 18px;
+  padding: 20px;
+}
+.pintana-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 285px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px;
+  border-radius: 24px;
+  color: white;
+  background:
+    radial-gradient(circle at 82% 10%, rgba(34,211,238,.25), transparent 26%),
+    linear-gradient(135deg, #172554, #1d4ed8 58%, #0891b2);
+}
+.pintana-hero:after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  right: -100px;
+  bottom: -130px;
+  box-shadow: 0 0 0 38px rgba(255,255,255,.035), 0 0 0 78px rgba(255,255,255,.025);
+}
+.pintana-hero > * { position: relative; z-index: 1; }
+.pintana-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: rgba(255,255,255,.13);
+  border: 1px solid rgba(255,255,255,.2);
+}
+.pintana-icon .icon { width: 28px; height: 28px; }
+.pintana-hero h3 { margin: 18px 0 8px; font-size: 1.8rem; letter-spacing: -.04em; }
+.pintana-hero p { color: rgba(226,232,240,.84); line-height: 1.62; margin: 0; }
+.pintana-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.fact-panel {
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #f8fafc, #fff);
+  padding: 22px;
+}
+.fact-panel h3 { margin: 0 0 15px; letter-spacing: -.02em; }
+.fact-list { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; }
+.fact-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  gap: 10px;
+  align-items: start;
+  color: #475569;
+  line-height: 1.48;
+}
+.fact-list .icon { width: 18px; height: 18px; margin-top: 2px; }
+.fact-list .yes { color: var(--green); }
+.fact-list .no { color: var(--rose); }
+.footer-note {
+  padding: 16px 0 40px;
+  color: var(--muted);
+  text-align: center;
+  font-size: .92rem;
+}
+.hidden-by-search { display: none !important; }
+@media (max-width: 1120px) {
+  .hero-grid, .pintana-panel { grid-template-columns: 1fr; }
+  .hero-card { max-width: 560px; }
+  .app-layout { grid-template-columns: 1fr; }
+  .sidebar { position: relative; top: 0; }
+  .grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 720px) {
+  .hero { padding-top: 28px; }
+  .hero-top { align-items: flex-start; flex-direction: column; margin-bottom: 28px; }
+  .stats-grid, .grid, .grid.two { grid-template-columns: 1fr; }
+  .section-head { flex-direction: column; }
+  .hero-number { font-size: 3.2rem; }
+}
 </style>
 </head>
 <body>
-<div class="container">
-<div id="progress-bar"><ul>
-<li id="quest_bar_1">1</li>
-<li id="quest_bar_2">2</li>
-<li id="quest_bar_3">3</li>
-<li id="quest_bar_4">4</li>
-<li id="quest_bar_5">5</li>
-<li id="quest_bar_6">6</li>
-<li id="quest_bar_7">7</li>
-<li id="quest_bar_8">8</li>
-<li id="quest_bar_9">9</li>
-<li id="quest_bar_10">10</li>
-<li id="quest_bar_11">11</li>
-<li id="quest_bar_12">12</li>
-<li id="quest_bar_13">13</li>
-<li id="quest_bar_14">14</li>
-<li id="quest_bar_15">15</li>
-<li id="quest_bar_16">16</li>
-<li id="quest_bar_17">17</li>
-<li id="quest_bar_18">18</li>
-<li id="quest_bar_19">19</li>
-<li id="quest_bar_20">20</li>
-<li id="quest_bar_21">21</li>
-<li id="quest_bar_22">22</li>
-<li id="quest_bar_23">23</li>
-<li id="quest_bar_24">24</li>
-<li id="quest_bar_25">25</li>
-<li id="quest_bar_26">26</li>
-<li id="quest_bar_27">27</li>
-<li id="quest_bar_28">28</li>
-<li id="quest_bar_29">29</li>
-<li id="quest_bar_30">30</li>
-<li id="quest_bar_31">31</li>
-<li id="quest_bar_32">32</li>
-<li id="quest_bar_33">33</li>
-<li id="quest_bar_34">34</li>
-<li id="quest_bar_35">35</li>
-</ul></div>
-<h1 class="my-4">Test Inteligente Clase B <small class="text-muted fs-5">(Examen Local)</small></h1>
 
-<div class="card" id="quest_1">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Cuáles son los síntomas más comunes que indican un problema en el sistema de dirección de mi vehículo?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/666d85b5e4648940839ffdb95da927ea.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012244510" class="list-group-item">A) El volante está desajustado.</li>
-          <li id="012244520" class="list-group-item">B) Le falta aceite al motor.</li>
-          <li id="012244531" class="list-group-item">C) Le falta presión de aire a una rueda delantera.</li>
-        </ul>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-test" viewBox="0 0 24 24"><path d="M7 3.8h7.2L18.5 8v12.2H7z"/><path d="M14 4v4.4h4.4"/><path d="M9.5 12h5.6M9.5 15.3h5.6M9.5 8.9h2.2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4.5 5.2c2.2-1 4.5-.8 7.5.8v13c-3-1.6-5.3-1.8-7.5-.8z"/><path d="M19.5 5.2c-2.2-1-4.5-.8-7.5.8v13c3-1.6 5.3-1.8 7.5-.8z"/></symbol>
+  <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4 4v13h-11z"/><path d="M13.3 3.7v4h4"/><path d="M8.7 15.6h6.6M8.7 12.6h6.6M8.7 18.2h4.1"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="13" rx="3"/><path d="M10.2 9.3l5 2.7-5 2.7z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.2-5.2-6.2-10.3A6.2 6.2 0 0 1 12 4.5a6.2 6.2 0 0 1 6.2 6.2C18.2 15.8 12 21 12 21z"/><circle cx="12" cy="10.7" r="2.1"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 13.2l1.6-4.7A2.4 2.4 0 0 1 8.9 6.7h6.2a2.4 2.4 0 0 1 2.3 1.8l1.6 4.7"/><path d="M4.4 13.2h15.2a1.7 1.7 0 0 1 1.7 1.7v2.6a1 1 0 0 1-1 1h-1.5"/><path d="M5.2 18.5H3.7a1 1 0 0 1-1-1v-2.6a1.7 1.7 0 0 1 1.7-1.7"/><circle cx="7.4" cy="18.3" r="1.7"/><circle cx="16.6" cy="18.3" r="1.7"/><path d="M9.1 18.3h5.8"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M12 10.8v5"/><path d="M12 7.5v.2"/></symbol>
+  <symbol id="i-course" viewBox="0 0 24 24"><path d="M3.5 9.2L12 5l8.5 4.2L12 13.4z"/><path d="M6.8 11.2v4.3c0 1.5 2.3 2.8 5.2 2.8s5.2-1.3 5.2-2.8v-4.3"/><path d="M20.2 9.5v5.2"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.8 6.5h5.2l1.8 2h9.4a1.5 1.5 0 0 1 1.5 1.5v7.2a2.3 2.3 0 0 1-2.3 2.3H4.6a2.3 2.3 0 0 1-2.3-2.3V7.3a1 1 0 0 1 1.5-.8z"/><path d="M3.5 10h18"/></symbol>
+  <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 4.2l9 15.2H3z"/><path d="M12 10v4"/><path d="M12 17.1v.2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6"/><path d="M15.3 15.3L20 20"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13"/><path d="M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l4.7 4.7L19.5 6.8"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-top">
+      <div class="brand"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-car"></use></svg></span><span>Practicatest Local</span></div>
+      <div class="environment-pill"><span class="pulse"></span>Servido localmente</div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">Biblioteca completa clase B</div>
+        <h1>Todo tu material de estudio en un solo lugar.</h1>
+        <p class="hero-copy">Menú local para acceder a exámenes, capítulos, resúmenes, documentos, videos, cursos, examen práctico y la información disponible sobre La Pintana.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="examen-local.html"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg> Iniciar examen local</a>
+          <a class="btn btn-outline" href="licencia-conducir-pintana.html"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg> Ver guía La Pintana</a>
+        </div>
       </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_1" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      <div class="hero-card">
+        <div class="hero-card-label"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg> Cobertura local</div>
+        <div class="hero-number">595</div>
+        <p>preguntas organizadas en 17 exámenes interactivos de 35 preguntas cada uno</p>
+        <div class="hero-mini">
+          <div class="mini-stat"><b>17</b><span>tests</span></div>
+          <div class="mini-stat"><b>10</b><span>capítulos</span></div>
+          <div class="mini-stat"><b>3</b><span>PDF</span></div>
+        </div>
       </div>
     </div>
   </div>
-</div>
-<div class="card" id="quest_2">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué acción es recomendable realizar si llevas gafas de sol puestas al ingresar a un túnel?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/1cb0970b83f4366a5b6f00c42661a3f5.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="017281611" class="list-group-item">A) Quitártelas</li>
-          <li id="017281620" class="list-group-item">B) Ajustarlas</li>
-          <li id="017281630" class="list-group-item">C) Cambiar a gafas de sol</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_2" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_3">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Si estás tomando remedios que probablemente afectarán su conducción. ¿Qué deberías hacer usted?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/a83b51d543066385aa25ab272d5205c5.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014220030" class="list-group-item">A) Conducir sólo distancias cortas</li>
-          <li id="014220010" class="list-group-item">B) Limitar su conducción, sólo a viajes esenciales</li>
-          <li id="014220021" class="list-group-item">C) Consultar a su médico tratante</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_3" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_4">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Cómo se debe comprobar el nivel de aceite del motor?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/281801dfea80d74d00f619d5bc9b5b8b.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01270821" class="list-group-item">A) Con el motor parado.</li>
-          <li id="01270810" class="list-group-item">B) Con el motor en marcha.</li>
-          <li id="01270830" class="list-group-item">C) Con el vehículo levemente inclinado.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_4" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_5">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Qué debemos hacer cuando nos aproximamos a un cruce peatonal marcado en la vía:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/0109fcfaade07e1cbbb062021f1b9469.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014109910" class="list-group-item">A) Acelerar para pasar más rápido</li>
-          <li id="014109920" class="list-group-item">B) Tocar la bocina para alertar al peatón que no se baje de la vereda</li>
-          <li id="014109931" class="list-group-item">C) Reducir la velocidad</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_5" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_6">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Con respecto al Líquido de freno: I) Revísalo periódicamente según las indicaciones de fabricante II) El líquido de freno no se consume y si disminuye es porque hay algún defecto mecánico III) Si el nivel está bajo, puede causar un siniestro.</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/ecbfe57b0b75c951744580a55a9847b3.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012204110" class="list-group-item">A) Sólo III</li>
-          <li id="012204131" class="list-group-item">B) I, II y III.</li>
-          <li id="012204120" class="list-group-item">C) Sólo I</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_6" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_7">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Usted está a punto de conducir, pero se siente enfermo. Usted debería...</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/4d18f106606aaaf7c5c1c02f2bcf57bb.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01330731" class="list-group-item">A) No conducir.</li>
-          <li id="01330720" class="list-group-item">B) Acortar el viaje si puede.</li>
-          <li id="01330710" class="list-group-item">C) Tomar una medicina antes de conducir.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_7" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_8">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>En relación a la licencia Clase B, es correcto afirmar que:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/72c805e2d4fcc2684eebc7742a036678.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="019220511" class="list-group-item">A) Puedes transportar un máximo de 9 personas y además un remolque que no supere la tara del vehículo</li>
-          <li id="019220530" class="list-group-item">B) Puedes transportar un máximo de 6 personas y además un remolque que no supere la tara del vehículo</li>
-          <li id="019220520" class="list-group-item">C) Puedes transportar un máximo de 4 personas y además un remolque que supere la tara del vehículo</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_8" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_9">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿En qué rango de edades se percibe con mayor intensidad los efectos del alcohol?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/dbe03ae70df3eb7932cf6f5982b94265.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014216911" class="list-group-item">A) Menores de 18 años y mayores de 65 años.</li>
-          <li id="014216920" class="list-group-item">B) Todas las personas se ven afectadas de la misma forma.</li>
-          <li id="014216930" class="list-group-item">C) Entre 18 años y 40 años.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_9" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_10">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Cuál es el color de fondo de la señalización informativa de autopistas?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/80123867745094bbd8f0a17b53c585a6.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01962430" class="list-group-item">A) Café o blanca.</li>
-          <li id="01962421" class="list-group-item">B) Azul o verde.</li>
-          <li id="01962410" class="list-group-item">C) Blanco y rojo.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_10" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_11">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué mecanismo auxiliar ayuda a reducir el esfuerzo necesario para girar el volante?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/2261c563466ace5c960bb843940b1283.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012282521" class="list-group-item">A) Servodirección</li>
-          <li id="012282530" class="list-group-item">B) Transmisión automática</li>
-          <li id="012282510" class="list-group-item">C) Servofreno</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_11" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_12">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Puede evitar el conductor un siniestro de tránsito causado por el mal estado del vehículo?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/bbca3450118520b49457ad4039a676dd.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="011206911" class="list-group-item">A) Si, porqué el estado del vehículo depende, en gran medida, de él.</li>
-          <li id="011206920" class="list-group-item">B) No, porqué el mantenimiento del vehículo no afecta a los siniestros.</li>
-          <li id="011206930" class="list-group-item">C) No, una falla mecánica es siempre imprevisible e inevitable.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_12" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_13">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Usted va conduciendo en la ciudad por una calle con 2 pistas en sentido único de tránsito. A menos que alguna señal le indique otra cosa, usted no debe exceder los ...</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/69b928156eabede9e56a431fb38c00ee.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01637431" class="list-group-item">A) 50 km/hr</li>
-          <li id="01637410" class="list-group-item">B) 30 km/hr</li>
-          <li id="01637420" class="list-group-item">C) 60 km/hr</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_13" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_14">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Voy a 60 Km/h y se enciende la luz de la presión de aceite, yo debo:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/59051a936ee83fa7565c1e42dc60ec22.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012243230" class="list-group-item">A) Conducir a menor velocidad.</li>
-          <li id="012243221" class="list-group-item">B) Detener el motor.</li>
-          <li id="012243210" class="list-group-item">C) Acelerar para que lubrique más rápido.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_14" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_15">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué es un vehículo de emergencia?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/a37d085857816b6a6b244d5362a88ccc.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="010258111" class="list-group-item">A) Este tipo de vehículos podrán pertenecer al Cuerpo de Carabineros de Chile, Cuerpo de Bomberos y también como ambulancias de instituciones fiscales. También se considerarán así a las ambulancias de establecimientos particulares que cuenten con el permiso otorgado por la autoridad que sea competente.</li>
-          <li id="010258120" class="list-group-item">B) Se trata de un automóvil de uso público destinado al transporte de personas.</li>
-          <li id="010258130" class="list-group-item">C) Se trata de un vehículo a motor, destinado al transporte público y remunerado de personas. Se exceptúan de esta clasificación aquellos taxis que no efectúen servicios colectivos.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_15" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_16">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>En la imagen se observa un auto que pretende virar hacia la derecha en una intersección donde existe una ciclovía. Por la ciclovía se aproxima un ciclista. ¿Qué debería hacer la persona que conduce el auto?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/3e9e3045590a2eb7507887c89ae199e5.webp" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="015338310" class="list-group-item">A) Acelerar para virar antes de que el ciclista alcance el cruce.</li>
-          <li id="015338320" class="list-group-item">B) Tocar la bocina para advertir al ciclista que detenga su marcha.</li>
-          <li id="015338331" class="list-group-item">C) Ceder el paso al ciclista, esperar a que pase con seguridad y luego completar el viraje.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_16" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_17">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Aumentan el consumo, y por lo tanto la contaminación:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/d1d3af4145df92654dbcad2b645f15c9.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="018124510" class="list-group-item">A) Llenado de combustible</li>
-          <li id="018124521" class="list-group-item">B) Un mantenimiento deficiente (lubricación inadecuada, presión baja de los neumáticos, etc.).</li>
-          <li id="018124530" class="list-group-item">C) Salir en la marcha adecuada, sin mantener el embrague presionado por tiempo prolongado, y sin acelerar bruscamente.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_17" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_18">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Frente a problemas en la vía u otros conductores, uno debe:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/dbdc5a7e250bb626fdc3cce6934c7680.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014250030" class="list-group-item">A) Reprimir todo sentimiento.</li>
-          <li id="014250021" class="list-group-item">B) Autocontrolar las reacciones.</li>
-          <li id="014250010" class="list-group-item">C) Reaccionar para botar la ira.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_18" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_19">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>En un automóvil, ¿sobre qué ruedas actúa el freno de servicio o freno de pié?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/163a1fd0d32427ffefe28f2362756af1.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01275020" class="list-group-item">A) Sobre las delanteras</li>
-          <li id="01275011" class="list-group-item">B) Sobre todas las ruedas</li>
-          <li id="01275030" class="list-group-item">C) Sobre las traseras</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_19" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_20">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué tipo de alteraciones de comportamiento puede experimentar una persona fatigada al volante?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/7cbe8a9b78a832ded66e4176e5473ad1.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014293730" class="list-group-item">A) La persona aumenta su atención al entorno y reduce la velocidad.</li>
-          <li id="014293721" class="list-group-item">B) La persona comienza a conducir de forma automática, asume mayores riesgos y puede volverse más nerviosa o irritable</li>
-          <li id="014293710" class="list-group-item">C) La persona se vuelve más calmada y reduce los riesgos al volante.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_20" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_21">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>De las siguientes afirmaciones sobre la visión, ¿Cuál o cuáles es(son) verdadera(s)? I) El tener una buena visión es imprescindible para poder captar las diversas situaciones que se presentan al conducir. II) Existe un alto riesgo de que los conductores cuyo campo visual no es lo suficientemente amplio, no alcancen a reaccionar a tiempo ante peligros provenientes de los lados. III) Si usted conduce durante un largo tiempo en condiciones difíciles, puede tener problemas para apreciar correctamente lo que ve y, por lo tanto, tomar decisiones equivocadas. IV) Las personas jóvenes son más sensibles a la luz deslumbrante que los mayores.</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/cd72ceeba6782e433a1d2f49eb01bbc9.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01429620" class="list-group-item">A) II y IV.</li>
-          <li id="01429611" class="list-group-item">B) I, II y III</li>
-          <li id="01429630" class="list-group-item">C) Todas las mencionadas.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_21" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_22">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Puedo reconocer los tipos de vehículos, en la oscuridad, fijándome en:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/c0b9624b9e099f3084653a8570ff8a72.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="017248610" class="list-group-item">A) Las formas.</li>
-          <li id="017248630" class="list-group-item">B) Las vías.</li>
-          <li id="017248621" class="list-group-item">C) Las luces.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_22" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_23">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Las cosas se reconocen con la vision:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/85e383d812ebc523a13a2e40b8b3dcce.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014138930" class="list-group-item">A) Indirecta.</li>
-          <li id="014138911" class="list-group-item">B) Directa</li>
-          <li id="014138920" class="list-group-item">C) Periférica</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_23" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_24">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿De qué factores depende la distancia de frenado de un vehículo?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/9d8cfba19de1df71ce892396fae884a3.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012288610" class="list-group-item">A) Solo de la velocidad y del estado de los frenos.</li>
-          <li id="012288621" class="list-group-item">B) De la velocidad, el estado de la calzada, la pendiente, el estado de los frenos y neumáticos, y la forma de frenar.</li>
-          <li id="012288630" class="list-group-item">C) Solo del estado de la calzada y de los neumáticos.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_24" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_25">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>En un camino muy transitado usted desea adelantar a un camión con remolque que va lentamente delante suyo, ¿qué debería hacer usted?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/78f6367ba108ae38a884f16a83a07d2f.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01634420" class="list-group-item">A) Esperar atrás del camión hasta que su conductor le indique que puede adelantarlo.</li>
-          <li id="01634411" class="list-group-item">B) Mantenerse bien atrás del camión hasta que pueda ver que tiene espacio suficiente como para adelantarlo.</li>
-          <li id="01634430" class="list-group-item">C) Seguir muy de cerca al camión desplazándose permanentemente hacia el centro de la calzada para poder ver hacia adelante.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_25" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_26">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Cuál de las siguientes afirmaciones es verdadera con respecto al cinturón de seguridad?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/87a4db68765297b598af73cb969f436b.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01225820" class="list-group-item">A) Los air-bags (o bolsas de aire) reemplazan ventajosamente al cinturón de seguridad.</li>
-          <li id="01225811" class="list-group-item">B) El cinturón de seguridad disminuye las posibilidades de sufrir lesiones en un accidente.</li>
-          <li id="01225830" class="list-group-item">C) Para quienes viajan en el asiento trasero de un automóvil el cinturón de seguridad no les presta utilidad.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_26" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_27">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Luego de pasar sobre un gran charco de agua, ¿Qué parte del automóvil es conveniente accionar repetidamente y en forma suave, para que el calor producido por el roce evapore la humedad?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/c5d8ed3ba04dc9b9be1e25e325c43b2b.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="017224720" class="list-group-item">A) El embrague</li>
-          <li id="017224711" class="list-group-item">B) El pedal de freno</li>
-          <li id="017224730" class="list-group-item">C) La palanca de cambios.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_27" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_28">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué sucede con los ciclos en cuanto a los espejos retrovisores?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/4403f8a50e51e71dc7e0b0861e4512f2.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="015279710" class="list-group-item">A) Tienen espejos laterales grandes</li>
-          <li id="015279721" class="list-group-item">B) No tienen espejos retrovisores</li>
-          <li id="015279730" class="list-group-item">C) Tienen espejos retrovisores más pequeños que los vehículos</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_28" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_29">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Cuál de las siguientes opciones corresponden a un mito, y no es verdadera al consumo del alcohol?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/b9091c27d70a26dd2660d32287dbadbf.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014158030" class="list-group-item">A) Consumir alcohol con el estomago vació aumenta su velocidad de absorción en el cuerpo humano</li>
-          <li id="014158010" class="list-group-item">B) Beber una copa de vino disminuye la capacidad de una persona al conducir</li>
-          <li id="014158021" class="list-group-item">C) Tomar cafe luego de haber ingerido alcohol permite que su efecto en la sangre disminuye</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_29" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_30">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>En relación a los frenos en un vehículo, ¿Cuál afirmación es INCORRECTA?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/2d0f80c9a12c8d44c9a023b91b5c22bc.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="012228710" class="list-group-item">A) Los vehículos tienen dos sistemas de frenos, que actúan independientemente uno del otro.</li>
-          <li id="012228731" class="list-group-item">B) Los vehículos tienen tres sistemas de frenos, que actúan en forma conjunta a través de un proceso automatizado.</li>
-          <li id="012228720" class="list-group-item">C) Los vehículos equipados con ABS no pierden el control de la dirección en frenadas intempestivas.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_30" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_31">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Marque las alternativas correctas que estableció la ley Emilia como sanción: I) Conductores que se niegan injustificadamente a realizar el alcohotest o la alcoholemia. II) Conductores que se fugan del lugar del accidente. III) Lesionar gravemente o provocar la muerte de una persona conduciendo en estado de ebriedad</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/cdb89f15667af18f67eb4c1323c8848e.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014102220" class="list-group-item">A) Sólo III.</li>
-          <li id="014102231" class="list-group-item">B) I, II y III.</li>
-          <li id="014102210" class="list-group-item">C) Sólo I y II.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_31" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_32">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Por qué es importante mostrar y fomentar actitudes responsables y positivas al conducir?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/ec50bff8949ee8463424ee474d679784.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014290330" class="list-group-item">A) Porque te ayuda a evitar cualquier tipo de responsabilidad en caso de un siniestro.</li>
-          <li id="014290320" class="list-group-item">B) Porque te permite conducir más rápido sin preocuparte por los demás.</li>
-          <li id="014290311" class="list-group-item">C) Porque te convierte en una persona conductora autónoma y segura, respetando las reglas básicas de seguridad de tránsito.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_32" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_33">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>La información llega al conductor desde su entorno y de su mismo cuerpo. En la recogida de la información se ven implicados los sentidos, marque las afirmaciones Incorrectas:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/3680fcd331fd2a678aa47c58f1f82871.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="014122211" class="list-group-item">A) La vista. Es el sentido que tiene menos importancia, puesto que es el que más participa en la recogida de información, más del 0,5%.</li>
-          <li id="014122220" class="list-group-item">B) El olfato. Puede indicar alguna avería en el sistema de frenado o de los neumáticos.</li>
-          <li id="014122230" class="list-group-item">C) El oído. Interviene en el propio proceso de conducir: revoluciones del motor para cambiar de marcha, vehículos de emergencia que se aproximan, vehículos a alta velocidad, etc. El oído es fundamental para el empleo de señales acústicas, tanto del propio vehículo (señalizadores), como de otros usuarios.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_33" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_34">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>¿Qué significa esta señal?</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/9c59afe9e61b3000b818addda0903c24.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01947221" class="list-group-item">A) Cruce de peatones.</li>
-          <li id="01947230" class="list-group-item">B) Niños jugando.</li>
-          <li id="01947210" class="list-group-item">C) Zona de escuela.</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_34" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="card" id="quest_35">
-  <div class="card-body">
-    <div class="row">
-      <div class="col-lg-8">
-        <h4>Un vehiculo con un buen mantenimiento, provoca:</h4>
-        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/e0161d1446a159931207124107719da2.jpg" /></div>
-        <ul class="list-group test_simple mb-2">
-          <li id="01897820" class="list-group-item">A) Consume mas combustible.</li>
-          <li id="01897811" class="list-group-item">B) Consume menos combustible.</li>
-          <li id="01897830" class="list-group-item">C) Emite más contaminantes</li>
-        </ul>
-      </div>
-      <div class="col-lg-4">
-        <a id="pregunta_step_35" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
-      </div>
-    </div>
+</header>
+
+<div class="container stats-strip">
+  <div class="stats-grid">
+    <div class="stat-card"><span class="stat-icon tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><div><b>17</b><span>exámenes interactivos</span></div></div>
+    <div class="stat-card"><span class="stat-icon tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><div><b>10</b><span>capítulos temáticos</span></div></div>
+    <div class="stat-card"><span class="stat-icon tone-green"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg></span><div><b>2</b><span>PDF de conducción</span></div></div>
+    <div class="stat-card"><span class="stat-icon tone-rose"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span><div><b>1</b><span>circuito La Pintana enlazado</span></div></div>
   </div>
 </div>
 
-<div class="text-center mb-5">
-  <button id="clic" class="btn btn-primary btn-lg">Corregir Examen</button>
-</div>
-</div>
+<main class="container app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-head">
+      <div class="sidebar-title"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>Menú completo</div>
+      <div class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="buscador" class="search-input" type="search" placeholder="Buscar material, capítulo o comuna"></div>
+    </div>
+    <nav class="side-nav">
+      <div class="nav-section-label">Secciones</div>
+      <a class="side-link" href="#pintana"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg>La Pintana <small>comuna</small></a>
+      <a class="side-link" href="#examenes"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg>Exámenes <small>7</small></a>
+      <a class="side-link" href="#capitulos"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>Capítulos <small>10</small></a>
+      <a class="side-link" href="#estudio"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Estudio <small>8</small></a>
+      <a class="side-link" href="#practico"><svg class="icon" aria-hidden="true"><use href="#i-car"></use></svg>Práctico <small>2</small></a>
+      <a class="side-link" href="#cursos"><svg class="icon" aria-hidden="true"><use href="#i-course"></use></svg>Cursos <small>3</small></a>
+      <a class="side-link" href="#otros"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg>Otros <small>3</small></a>
+      <div class="nav-section-label">Estado</div>
+      <a class="side-link" href="#estado"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>Cobertura local</a>
+    </nav>
+    <div class="sidebar-note"><strong>Nota:</strong> los videos de circuitos municipales dependen de YouTube e internet.</div>
+  </aside>
 
-<div class="modal fade" id="result-modal" tabindex="-1">
-  <div class="modal-dialog modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header"><h5 class="modal-title">Resultado del Examen</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
-      <div class="modal-body" id="result-body"></div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
-        <button type="button" class="btn btn-primary" onclick="location.reload()">Repetir</button>
+  <div class="content">
+    <div id="estado" class="notice">
+      <svg class="icon" aria-hidden="true"><use href="#i-warning"></use></svg>
+      <div><strong>Estado real del material local</strong><p>El contenido principal está disponible localmente: exámenes, capítulos, resúmenes, PDF y guía del examen práctico. No está todo 100% offline: los circuitos municipales —incluido La Pintana— son videos externos de YouTube, y hay algunas imágenes secundarias con rutas rotas dentro de resúmenes y La Pintana.</p></div>
+    </div>
+<section id="pintana" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-rose"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span><div><h2>La Pintana — comuna y examen práctico</h2><p>Información municipal, requisitos por clase y acceso al circuito práctico disponible.</p></div></div>
+    <span class="count-pill">Sección prioritaria</span>
+  </div>
+  <div class="pintana-panel">
+    <div class="pintana-hero">
+      <div>
+        <span class="pintana-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span>
+        <h3>Licencia de conducir en La Pintana</h3>
+        <p>Incluye dirección, horario, teléfono, requisitos y trámites para clases B, C, A1/A2/A4, A3/A5, D y E. También indica que el examen teórico clase B tiene 35 preguntas y que el práctico se rinde en circuito con evaluador.</p>
+      </div>
+      <div class="pintana-actions">
+        <a class="btn btn-primary" href="licencia-conducir-pintana.html"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg> Abrir guía local</a>
+        <a class="btn btn-outline" href="https://www.youtube.com/embed/BREndMc56IA?si=Q1D84rVvrtLy6aNy" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-video"></use></svg> Ver circuito externo</a>
       </div>
     </div>
+    <div class="fact-panel">
+      <h3>Qué contiene y qué no contiene</h3>
+      <ul class="fact-list">
+        <li><svg class="icon yes" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Sí contiene:</strong> datos de la Dirección de Tránsito de La Pintana.</span></li>
+        <li><svg class="icon yes" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Sí contiene:</strong> requisitos municipales y clases de licencia.</span></li>
+        <li><svg class="icon yes" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Sí enlaza:</strong> video del circuito práctico de La Pintana en YouTube.</span></li>
+        <li><svg class="icon no" aria-hidden="true"><use href="#i-warning"></use></svg><span><strong>No contiene:</strong> preguntas teóricas específicas por comuna.</span></li>
+        <li><svg class="icon no" aria-hidden="true"><use href="#i-warning"></use></svg><span><strong>No contiene offline:</strong> recorrido calle por calle, mapa o ruta exacta de La Pintana.</span></li>
+      </ul>
+    </div>
   </div>
-</div>
+</section>
+<section id="examenes" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><div><h2>Exámenes generales Clase B</h2><p>Tests interactivos locales de 35 preguntas con corrección visual.</p></div></div>
+    <span class="count-pill">7 exámenes</span>
+  </div>
+  <div class="grid">
+<a class="card-link menu-item" data-name="examen local recomendado versión offline del test inteligente clase b, con imágenes locales." href="examen-local.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Examen local recomendado</div>
+  <div class="card-desc">Versión offline del test inteligente clase B, con imágenes locales.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="test fácil preguntas iniciales para practicar conceptos básicos." href="examen-facil.html">
+  <div class="card-top"><span class="icon-chip tone-green"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Test fácil</div>
+  <div class="card-desc">Preguntas iniciales para practicar conceptos básicos.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="test difícil preguntas más exigentes para reforzar preparación." href="examen-dificil.html">
+  <div class="card-top"><span class="icon-chip tone-rose"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Test difícil</div>
+  <div class="card-desc">Preguntas más exigentes para reforzar preparación.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="últimas preguntas recopilación de preguntas recientes o frecuentes." href="examen-ultimas.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Últimas preguntas</div>
+  <div class="card-desc">Recopilación de preguntas recientes o frecuentes.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="test id 84137 examen identificado por número, con preguntas variadas." href="examen-84137.html">
+  <div class="card-top"><span class="icon-chip tone-cyan"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Test ID 84137</div>
+  <div class="card-desc">Examen identificado por número, con preguntas variadas.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="cisterna — últimas preguntas examen general extraído con referencia a cisterna." href="examen-cisterna-ultimas-preguntas.html">
+  <div class="card-top"><span class="icon-chip tone-amber"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Cisterna — últimas preguntas</div>
+  <div class="card-desc">Examen general extraído con referencia a Cisterna.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="cisterna — modo aprendizaje versión de estudio/aprendizaje de las últimas preguntas." href="examen-cisterna-ultimas-preguntas-aprendizaje.html">
+  <div class="card-top"><span class="icon-chip tone-green"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Cisterna — modo aprendizaje</div>
+  <div class="card-desc">Versión de estudio/aprendizaje de las últimas preguntas.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+  </div>
+</section>
+<section id="capitulos" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><div><h2>Exámenes por capítulos del libro</h2><p>Diez pruebas temáticas para estudiar por materia; cada una tiene 35 preguntas.</p></div></div>
+    <span class="count-pill">350 preguntas</span>
+  </div>
+  <div class="grid two">
+<a class="card-link menu-item" data-name="capítulo 10 — anexos y definiciones conceptos, definiciones y anexos del manual." href="examen-capitulo-10-anexos.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 10 — Anexos y definiciones</div>
+  <div class="card-desc">Conceptos, definiciones y anexos del manual.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 11 — siniestros de tránsito prevención, consecuencias y responsabilidad en siniestros." href="examen-capitulo-11-siniestros.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 11 — Siniestros de tránsito</div>
+  <div class="card-desc">Prevención, consecuencias y responsabilidad en siniestros.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 12 — principios de la conducción fundamentos de conducción segura y responsable." href="examen-capitulo-12-principios.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 12 — Principios de la conducción</div>
+  <div class="card-desc">Fundamentos de conducción segura y responsable.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 13 — convivencia vial relación con peatones, ciclistas, conductores y usuarios de la vía." href="examen-capitulo-13-convivencia.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 13 — Convivencia vial</div>
+  <div class="card-desc">Relación con peatones, ciclistas, conductores y usuarios de la vía.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 14 — la persona en el tránsito factores humanos, salud, alcohol, fatiga y comportamiento." href="examen-capitulo-14-persona.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 14 — La persona en el tránsito</div>
+  <div class="card-desc">Factores humanos, salud, alcohol, fatiga y comportamiento.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 15 — usuarios vulnerables peatones, ciclistas, motociclistas, niños y adultos mayores." href="examen-capitulo-15-vulnerables.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 15 — Usuarios vulnerables</div>
+  <div class="card-desc">Peatones, ciclistas, motociclistas, niños y adultos mayores.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 16 — normas de circulación preferencias, velocidad, maniobras, señales y reglas viales." href="examen-capitulo-16-normas.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 16 — Normas de circulación</div>
+  <div class="card-desc">Preferencias, velocidad, maniobras, señales y reglas viales.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 17 — circunstancias especiales conducción nocturna, lluvia, vías inclinadas y condiciones adversas." href="examen-capitulo-17-circunstancias.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 17 — Circunstancias especiales</div>
+  <div class="card-desc">Conducción nocturna, lluvia, vías inclinadas y condiciones adversas.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 18 — conducción eficiente consumo, contaminación, mantenimiento y eficiencia del vehículo." href="examen-capitulo-18-eficiente.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 18 — Conducción eficiente</div>
+  <div class="card-desc">Consumo, contaminación, mantenimiento y eficiencia del vehículo.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+<a class="card-link menu-item" data-name="capítulo 19 — informaciones importantes documentación, licencias, seguros y obligaciones relevantes." href="examen-capitulo-19-info.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Capítulo 19 — Informaciones importantes</div>
+  <div class="card-desc">Documentación, licencias, seguros y obligaciones relevantes.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">35 preguntas</span></div>
+</a>
+  </div>
+</section>
+<section id="estudio" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-green"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><div><h2>Material de estudio</h2><p>Resúmenes, manual, diccionario, situaciones y videos guardados.</p></div></div>
+    <span class="count-pill">8 recursos</span>
+  </div>
+  <div class="grid">
+<a class="card-link menu-item" data-name="resumen del libro clase b 2026 resumen estructurado del libro para la conducción." href="resumen-libro-clase-B.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Resumen del libro Clase B 2026</div>
+  <div class="card-desc">Resumen estructurado del libro para la conducción.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge warning">Algunas imágenes rotas</span></div>
+</a>
+<a class="card-link menu-item" data-name="resumen en 220 frases repaso rápido de ideas clave para memorizar." href="resumen-220-frases-clase-B.html">
+  <div class="card-top"><span class="icon-chip tone-green"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Resumen en 220 frases</div>
+  <div class="card-desc">Repaso rápido de ideas clave para memorizar.</div>
+  <div class="badges"><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="libro del nuevo conductor 2026 manual oficial en pdf, descargado en la carpeta local." href="libro-nuevo-conductor-2026.pdf">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Libro del nuevo conductor 2026</div>
+  <div class="card-desc">Manual oficial en PDF, descargado en la carpeta local.</div>
+  <div class="badges"><span class="badge pdf">PDF</span><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="diccionario practicatest clase b definiciones y conceptos en pdf." href="diccionario-practicatest-claseB.pdf">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Diccionario Practicatest Clase B</div>
+  <div class="card-desc">Definiciones y conceptos en PDF.</div>
+  <div class="badges"><span class="badge pdf">PDF</span><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="libro del conductor — página local página html que enlaza o presenta el libro online." href="libro-nuevo-conductor-clase-B.html">
+  <div class="card-top"><span class="icon-chip tone-cyan"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Libro del conductor — página local</div>
+  <div class="card-desc">Página HTML que enlaza o presenta el libro online.</div>
+  <div class="badges"><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="situaciones de tránsito casos prácticos y criterios para resolver situaciones viales." href="situaciones-transito.html">
+  <div class="card-top"><span class="icon-chip tone-amber"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Situaciones de tránsito</div>
+  <div class="card-desc">Casos prácticos y criterios para resolver situaciones viales.</div>
+  <div class="badges"><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="videos clase b página local con videos educativos enlazados." href="videos-clase-B.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-video"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Videos Clase B</div>
+  <div class="card-desc">Página local con videos educativos enlazados.</div>
+  <div class="badges"><span class="badge video">Videos</span><span class="badge warning">Requiere internet</span></div>
+</a>
+<a class="card-link menu-item" data-name="preguntas en formato texto/markdown versión extraída en texto del test inteligente clase b." href="examen-clase-B-inteligentes.md">
+  <div class="card-top"><span class="icon-chip tone-green"><svg class="icon" aria-hidden="true"><use href="#i-test"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Preguntas en formato texto/Markdown</div>
+  <div class="card-desc">Versión extraída en texto del test inteligente clase B.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge local">Texto</span></div>
+</a>
+  </div>
+</section>
+<section id="practico" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-cyan"><svg class="icon" aria-hidden="true"><use href="#i-car"></use></svg></span><div><h2>Examen práctico Clase B</h2><p>Guía de evaluación, faltas, etapas y circuitos municipales.</p></div></div>
+    <span class="count-pill">2 recursos</span>
+  </div>
+  <div class="grid two">
+<a class="card-link menu-item" data-name="guía completa del examen práctico explica duración, distancia, 15 etapas, faltas leves/graves/reprobatorias y enlaza circuitos por municipalidad." href="blog-examen-practico-clase-B.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-car"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Guía completa del examen práctico</div>
+  <div class="card-desc">Explica duración, distancia, 15 etapas, faltas leves/graves/reprobatorias y enlaza circuitos por municipalidad.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge video">Videos externos</span></div>
+</a>
+<a class="card-link menu-item" data-name="circuito práctico la pintana acceso directo al video externo enlazado por el material. no existe recorrido calle por calle guardado localmente." href="https://www.youtube.com/embed/BREndMc56IA?si=Q1D84rVvrtLy6aNy" target="_blank" rel="noopener">
+  <div class="card-top"><span class="icon-chip tone-rose"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Circuito práctico La Pintana</div>
+  <div class="card-desc">Acceso directo al video externo enlazado por el material. No existe recorrido calle por calle guardado localmente.</div>
+  <div class="badges"><span class="badge external">YouTube</span><span class="badge warning">Requiere internet</span></div>
+</a>
+  </div>
+</section>
+<section id="cursos" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-amber"><svg class="icon" aria-hidden="true"><use href="#i-course"></use></svg></span><div><h2>Cursos e información adicional</h2><p>Material complementario copiado junto al sitio.</p></div></div>
+    <span class="count-pill">3 recursos</span>
+  </div>
+  <div class="grid">
+<a class="card-link menu-item" data-name="cómo funciona practicatest explicación general del sistema de práctica y estudio." href="como-funciona.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Cómo funciona Practicatest</div>
+  <div class="card-desc">Explicación general del sistema de práctica y estudio.</div>
+  <div class="badges"><span class="badge local">Local</span></div>
+</a>
+<a class="card-link menu-item" data-name="curso gratuito de manejo con robbin material promocional/educativo de un curso de manejo." href="curso-manejo-robbin.html">
+  <div class="card-top"><span class="icon-chip tone-green"><svg class="icon" aria-hidden="true"><use href="#i-course"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Curso gratuito de manejo con Robbin</div>
+  <div class="card-desc">Material promocional/educativo de un curso de manejo.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge warning">Puede requerir internet</span></div>
+</a>
+<a class="card-link menu-item" data-name="docureality con conny contenido complementario de la escuela practicatest." href="curso-docureality-conny.html">
+  <div class="card-top"><span class="icon-chip tone-violet"><svg class="icon" aria-hidden="true"><use href="#i-course"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">DOCUREALITY con Conny</div>
+  <div class="card-desc">Contenido complementario de la escuela Practicatest.</div>
+  <div class="badges"><span class="badge local">Local</span><span class="badge warning">Puede requerir internet</span></div>
+</a>
+  </div>
+</section>
+<section id="otros" class="section">
+  <div class="section-head">
+    <div class="section-title-wrap"><span class="section-icon tone-rose"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></span><div><h2>Copias originales y otros documentos</h2><p>Archivos preservados tal como fueron capturados o guardados.</p></div></div>
+    <span class="count-pill">3 recursos</span>
+  </div>
+  <div class="grid">
+<a class="card-link menu-item" data-name="captura original del test teórico inteligente página original guardada desde practicatest con sus recursos capturados." href="Test teórico inteligente para la licencia clase B.html">
+  <div class="card-top"><span class="icon-chip tone-blue"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Captura original del test teórico inteligente</div>
+  <div class="card-desc">Página original guardada desde Practicatest con sus recursos capturados.</div>
+  <div class="badges"><span class="badge warning">Local parcial</span><span class="badge warning">Puede requerir internet</span></div>
+</a>
+<a class="card-link menu-item" data-name="examen local original con recursos remotos respaldo del antiguo index; usa imágenes y bootstrap desde internet." href="examen-local-remoto.html">
+  <div class="card-top"><span class="icon-chip tone-cyan"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Examen local original con recursos remotos</div>
+  <div class="card-desc">Respaldo del antiguo index; usa imágenes y Bootstrap desde internet.</div>
+  <div class="badges"><span class="badge external">Remoto</span><span class="badge warning">Requiere internet</span></div>
+</a>
+<a class="card-link menu-item" data-name="preproyecto conciliación bancaria pdf adicional guardado en la carpeta; no pertenece al material de conducción." href="Preproyecto_Conciliacion_Bancaria_Especificacion_Tecnica.pdf">
+  <div class="card-top"><span class="icon-chip tone-amber"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg></span><span class="arrow-chip"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></div>
+  <div class="card-title">Preproyecto Conciliación Bancaria</div>
+  <div class="card-desc">PDF adicional guardado en la carpeta; no pertenece al material de conducción.</div>
+  <div class="badges"><span class="badge pdf">PDF</span><span class="badge warning">No relacionado</span></div>
+</a>
+  </div>
+</section>
+  </div>
+</main>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<div class="footer-note">Practicatest local servido desde esta carpeta. Los enlaces marcados como externos requieren conexión a internet.</div>
+
 <script>
-$(document).on('click', '.test_simple li', function(e) {
-  e.preventDefault();
-  $(this).closest('.test_simple').find('li').removeClass('active');
-  $(this).addClass('active');
+const input = document.getElementById('buscador');
+const items = Array.from(document.querySelectorAll('.menu-item'));
+input.addEventListener('input', () => {
+  const q = input.value.trim().toLowerCase();
+  items.forEach(item => {
+    const text = (item.dataset.name + ' ' + item.textContent).toLowerCase();
+    item.classList.toggle('hidden-by-search', q && !text.includes(q));
+  });
+  document.querySelectorAll('.section').forEach(section => {
+    const visible = section.querySelectorAll('.menu-item:not(.hidden-by-search)').length;
+    section.classList.toggle('hidden-by-search', q && visible === 0);
+  });
 });
-
-$(document).on('click', '.bt-corregir-step', function(e) {
-  e.preventDefault();
-  var step = parseInt(this.id.split('_')[2]);
-  corregir_test(step);
-});
-
-function corregir_test(modeOrStep) {
-  var all = (modeOrStep === 'all');
-  var start = all ? 1 : modeOrStep;
-  var end   = all ? 35 : modeOrStep;
-  var aciertos = 0, fallos = 0;
-
-  for (var q = start; q <= end; q++) {
-    var $quest = $('#quest_' + q + ' .test_simple > li');
-    var selectedVal = 0, correctVal = 0, totalCorrect = 0;
-
-    $quest.each(function() {
-      var val = parseInt(this.id.slice(-1));
-      if (val > 0) { correctVal = val; totalCorrect++; }
-    });
-
-    $quest.each(function() {
-      var val = parseInt(this.id.slice(-1));
-      var $li = $(this);
-      var msg = '';
-      if ($li.hasClass('active')) {
-        if (val === 0) {
-          $li.addClass('failq');
-          msg = '<span class="badge bg-danger msg_test">Incorrecta</span>';
-        } else {
-          $li.addClass('passq');
-          selectedVal = val;
-          msg = '<span class="badge bg-success msg_test">Correcta</span>';
-        }
-      } else {
-        if (val === 0) {
-        } else if (val > 1) {
-          $li.addClass('warq');
-          msg = '<span class="badge bg-warning text-dark msg_test">Te olvidaste</span>';
-        } else {
-          $li.addClass('passq');
-          msg = '<span class="badge bg-success msg_test">Correcta</span>';
-        }
-      }
-      if (msg && !$li.find('.msg_test').length) $li.append(msg);
-    });
-
-    if (selectedVal === correctVal && correctVal > 0) {
-      $('#quest_bar_' + q).addClass('passq');
-      aciertos += (totalCorrect > 1 ? 2 : 1);
-    } else {
-      $('#quest_bar_' + q).addClass('failq');
-      fallos++;
-    }
-    $('#pregunta_step_' + q).hide();
-  }
-
-  if (!all) return false;
-
-  var pct = Math.round((aciertos / 35) * 100);
-  var passed = aciertos >= 24;
-  $('#result-body').html('<p><strong>Aciertos:</strong> ' + aciertos + ' / 35 (' + pct + '%)</p>' +
-    '<p><strong>Fallos:</strong> ' + fallos + '</p>' +
-    '<p class="fw-bold ' + (passed ? 'text-success' : 'text-danger') + '">' + (passed ? 'APROBADO' : 'REPROBADO') + '</p>');
-  new bootstrap.Modal(document.getElementById('result-modal')).show();
-  $('#clic').hide();
-}
-
-$('#clic').on('click', function() { corregir_test('all'); });
 </script>
 </body>
 </html>
