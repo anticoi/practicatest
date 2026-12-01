@@ -1,0 +1,2066 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practicatest Clase B - Cap 15: Usuarios Vulnerables</title>
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background: #f5f5f5; padding-bottom: 60px; }
+.card { margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.test_simple { list-style: none; padding: 0; }
+.test_simple li { padding: 12px 16px; margin-bottom: 6px; border: 1px solid #dee2e6; border-radius: 6px; cursor: pointer; background: #fff; transition: all .15s; }
+.test_simple li:hover { background: #e9ecef; }
+.test_simple li.active { background: #cfe2ff; border-color: #0d6efd; font-weight: 600; }
+.test_simple li.passq { background: #d1e7dd; border-color: #198754; }
+.test_simple li.failq { background: #f8d7da; border-color: #dc3545; }
+.test_simple li.warq { background: #fff3cd; border-color: #ffc107; }
+.msg_test { margin-left: 8px; font-size: .85rem; }
+.watermarked img { max-width: 100%; border-radius: 6px; }
+#progress-bar { position: sticky; top: 0; z-index: 1000; background: #fff; padding: 10px 0; border-bottom: 1px solid #dee2e6; }
+#progress-bar ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; padding: 0; margin: 0; }
+#progress-bar li { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e9ecef; font-size: .8rem; font-weight: 600; }
+#progress-bar li.passq { background: #198754; color: #fff; }
+#progress-bar li.failq { background: #dc3545; color: #fff; }
+</style>
+</head>
+<body>
+<div class="container">
+<div id="progress-bar"><ul>
+<li id="quest_bar_1">1</li><li id="quest_bar_2">2</li><li id="quest_bar_3">3</li><li id="quest_bar_4">4</li><li id="quest_bar_5">5</li>
+<li id="quest_bar_6">6</li><li id="quest_bar_7">7</li><li id="quest_bar_8">8</li><li id="quest_bar_9">9</li><li id="quest_bar_10">10</li>
+<li id="quest_bar_11">11</li><li id="quest_bar_12">12</li><li id="quest_bar_13">13</li><li id="quest_bar_14">14</li><li id="quest_bar_15">15</li>
+<li id="quest_bar_16">16</li><li id="quest_bar_17">17</li><li id="quest_bar_18">18</li><li id="quest_bar_19">19</li><li id="quest_bar_20">20</li>
+<li id="quest_bar_21">21</li><li id="quest_bar_22">22</li><li id="quest_bar_23">23</li><li id="quest_bar_24">24</li><li id="quest_bar_25">25</li>
+<li id="quest_bar_26">26</li><li id="quest_bar_27">27</li><li id="quest_bar_28">28</li><li id="quest_bar_29">29</li><li id="quest_bar_30">30</li>
+<li id="quest_bar_31">31</li><li id="quest_bar_32">32</li><li id="quest_bar_33">33</li><li id="quest_bar_34">34</li><li id="quest_bar_35">35</li>
+</ul></div>
+<h1 class="my-4">Capítulo 15: Las y los Usuarios Vulnerables <small class="text-muted fs-5">(Examen Local)</small></h1>
+                                        <div class="card" id="quest_1">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        1. Ser un buen conductor exige estar permanentemente atento al tránsito y ser considerado con los demás. Para usted, ¿qué significa esto?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/974ed5bb5c9bb4c860fac382624728ac.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01568120" class="list-group-item ">
+                            <a href="#">A) Ser un buen conductor es solamente estar preocupado de su vehículo.</a>
+                        </li>
+                        <li id="01568111" class="list-group-item ">
+                            <a href="#">B) Que debe anticiparse a las situaciones riesgosas y que debe contar siempre con los errores de los demás.</a>
+                        </li>
+                                                    <li id="01568130" class="list-group-item ">
+                                <a href="#">C) Que debe exigir que se respeten sus preferencias.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_1">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_2">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        2. En la situación que muestra la imagen ¿Qué debería hacer el conductor del vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/e90b829b05250aa835e861486a4f7ffe.webp" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015208510" class="list-group-item ">
+                            <a href="#">A) Indicarle con la mano al peatón que termine de cruzar rápidamente.</a>
+                        </li>
+                        <li id="015208531" class="list-group-item ">
+                            <a href="#">B) Continuar conduciendo lento y con precaución</a>
+                        </li>
+                                                    <li id="015208520" class="list-group-item ">
+                                <a href="#">C) Detenerse y esperar que el peatón cruce.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_2">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_3">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        3. ¿Hasta qué edad o tamaño es obligatorio que las niñas y niños sean transportados en un Sistema de Retención Infantil en Chile?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/527c80d425a5d3edf82d8661c71115d2.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015297811" class="list-group-item ">
+                            <a href="#">A) Hasta 8 años inclusive (es decir, hasta un día antes de cumplir los 9 años) o menos de 135 cm de estatura</a>
+                        </li>
+                        <li id="015297830" class="list-group-item ">
+                            <a href="#">B) Hasta los 13 años o menos de 140 cm de estatura</a>
+                        </li>
+                                                    <li id="015297820" class="list-group-item ">
+                                <a href="#">C) Hasta los 12 años o menos de 150 cm de estatura</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_3">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_4">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        4. Cuales son las lesiones de mayor importancia en caso de atropello a un ciclista.
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/d4d367254ee2ccc3efce7f943f9ff955.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01592730" class="list-group-item ">
+                            <a href="#">A) Brazos</a>
+                        </li>
+                        <li id="01592711" class="list-group-item ">
+                            <a href="#">B) Cabeza</a>
+                        </li>
+                                                    <li id="01592720" class="list-group-item ">
+                                <a href="#">C) Piernas</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_4">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_5">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        5. Si un conductor va circulando por la calle que se observa en la imagen, ¿Hacia qué punto es más importante que mire el conductor en este momento?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/d9bd7c4cfde49e0688f111b5c96288d0.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015231331" class="list-group-item ">
+                            <a href="#">A) Punto C, donde un peatón está comenzando a cruzar la calzada</a>
+                        </li>
+                        <li id="015231310" class="list-group-item ">
+                            <a href="#">B) Punto A, donde viene el auto azul en sentido contrario</a>
+                        </li>
+                                                    <li id="015231320" class="list-group-item ">
+                                <a href="#">C) Punto B, donde a los lejos un peatón está terminando de cruzar la calzada</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_5">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_6">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        6. Usted está esperando poder incorporarse a una vía principal desde una calle lateral. ¿Por qué razón debería usted poner especial atención a las motocicletas?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/9d755e722088f622e8af08e87a7ff5b4.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01540110" class="list-group-item ">
+                            <a href="#">A) Porque generalmente las motocicletas circulan más rápido que los autos.</a>
+                        </li>
+                        <li id="01540131" class="list-group-item ">
+                            <a href="#">B) Porque las motocicletas son pequeñas y difíciles de ver.</a>
+                        </li>
+                                                    <li id="01540120" class="list-group-item ">
+                                <a href="#">C) Porque las motocicletas tienen el derecho preferente de paso.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_6">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_7">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        7. ¿Qué debes hacer si conduces por la pista izquierda y ves un vehículo detenido en la pista derecha antes de un paso de cebra?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/edf883fa462443f673692d4d52e6061c.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015294610" class="list-group-item ">
+                            <a href="#">A) Acelerar para pasar antes que los peatones crucen.</a>
+                        </li>
+                        <li id="015294631" class="list-group-item ">
+                            <a href="#">B) Disminuir la velocidad y prepararte para detenerte.</a>
+                        </li>
+                                                    <li id="015294620" class="list-group-item ">
+                                <a href="#">C) Mantener la velocidad y continuar sin detenerse.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_7">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_8">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        8. ¿Cuál de las siguientes aseveraciones NO es característico de un individuo que cede con facilidad a la presión en grupo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/bfd235d41a7b03ea94618d33953c271e.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015208831" class="list-group-item ">
+                            <a href="#">A) Demuestra autonomía y voluntad para expresar su opinión.</a>
+                        </li>
+                        <li id="015208820" class="list-group-item ">
+                            <a href="#">B) Siente temor a ser motivo de bromas de los demás.</a>
+                        </li>
+                                                    <li id="015208810" class="list-group-item ">
+                                <a href="#">C) Es muy insegura de si misma.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_8">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_9">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        9. Trasladar a niños menores de 12 años en el asiento delantero y a niños de 8 años inclusive sin un Sistema de Retención Infantil en el asiento trasero, corresponden a:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/5f8bdfb86afbf6acefd1f24ff7aa75f9.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015200131" class="list-group-item ">
+                            <a href="#">A) Una falta gravisima</a>
+                        </li>
+                        <li id="015200110" class="list-group-item ">
+                            <a href="#">B) Una falta menos grave</a>
+                        </li>
+                                                    <li id="015200120" class="list-group-item ">
+                                <a href="#">C) Una falta grave</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_9">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_10">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        10. Al adelantar a animales que van por el camino, usted no debería...
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/784af0924fbc10cece7205ece8d88522.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01532720" class="list-group-item ">
+                            <a href="#">A) Cambiar a una marcha más baja.</a>
+                        </li>
+                        <li id="01532711" class="list-group-item ">
+                            <a href="#">B) Acelerar el motor o tocar la bocina.</a>
+                        </li>
+                                                    <li id="01532730" class="list-group-item ">
+                                <a href="#">C) Tener las luces encendidas.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_10">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_11">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        11. Por la vía van ciclistas a los que va a sobrepasar. ¿Qué espacio lateral, como mínimo, mantiene usted respecto de ellos al hacerlo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/6ec5531ecdbc1e38e09291ae83a74ea8.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01563010" class="list-group-item ">
+                            <a href="#">A) Poco menos de 1 metro, y al pasarlos toca la bocina.</a>
+                        </li>
+                        <li id="01563020" class="list-group-item ">
+                            <a href="#">B) Sólo unos 50 cm, porque los ciclistas no circulan muy rápido.</a>
+                        </li>
+                                                    <li id="01563031" class="list-group-item ">
+                                <a href="#">C) A lo menos 1,5 metros.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_11">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_12">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        12. ¿En qué áreas debes ser especialmente cauteloso debido a la posibilidad de que niñas y niños jueguen en calzadas y veredas?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/065500ad27930a035e62f2b87e81911f.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015296310" class="list-group-item ">
+                            <a href="#">A) En áreas comerciales.</a>
+                        </li>
+                        <li id="015296330" class="list-group-item ">
+                            <a href="#">B) En autopistas.</a>
+                        </li>
+                                                    <li id="015296321" class="list-group-item ">
+                                <a href="#">C) En áreas residenciales.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_12">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_13">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        13. Cuando el viento sopla muy fuertemente usted necesita tener especial cuidado ...
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/814df21cce1b6bb0e1480b4273cee012.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01540830" class="list-group-item ">
+                            <a href="#">A) Al virar hacia un camino angosto.</a>
+                        </li>
+                        <li id="01540810" class="list-group-item ">
+                            <a href="#">B) Al usar los frenos.</a>
+                        </li>
+                                                    <li id="01540821" class="list-group-item ">
+                                <a href="#">C) Al pasar cerca de ciclistas.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_13">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_14">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        14. ¿Qué precauciones debe tener en cuenta ante la presencia de ciclistas?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/17d594cefd0b719f6f912ec411f1bcbf.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01542121" class="list-group-item ">
+                            <a href="#">A) Ambas mencionadas.</a>
+                        </li>
+                        <li id="01542130" class="list-group-item ">
+                            <a href="#">B) Ante la proximidad de un ciclista en la acera, esté preparado para detenerse, podría ingresar sorpresivamente a la calzada.</a>
+                        </li>
+                                                    <li id="01542110" class="list-group-item ">
+                                <a href="#">C) Deje un espacio lateral suficiente a lo menos 1,5 metros ya que éste podría desviarse o tambalear.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_14">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_15">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        15. ¿Cuándo se hizo obligatorio en Chile el traslado de niñas y niños en Sistemas de Retención Infantil (SRI)?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/2e2a3870f27a198f2015d317797ec745.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015297510" class="list-group-item ">
+                            <a href="#">A) Desde 2010.</a>
+                        </li>
+                        <li id="015297530" class="list-group-item ">
+                            <a href="#">B) Desde 2016.</a>
+                        </li>
+                                                    <li id="015297521" class="list-group-item ">
+                                <a href="#">C) Desde 2006.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_15">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_16">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        16. ¿Puede un niño viajar en los brazos de un adulto?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/257a24bcc18d36bfc383449b4aac1149.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015112630" class="list-group-item ">
+                            <a href="#">A) Sí, es más seguro</a>
+                        </li>
+                        <li id="015112610" class="list-group-item ">
+                            <a href="#">B) Sí, si el viaje es en la ciudad</a>
+                        </li>
+                                                    <li id="015112621" class="list-group-item ">
+                                <a href="#">C) Nunca</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_16">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_17">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        17. ¿Cuál de los siguientes elementos influye al momento de elegir un Sistema de Retención Infantil (SRI)?     I) El sexo del niño y que sea de fácil instalación     II) Que cumpla con las normas reconocidas     III) El peso, la altura y la edad del niño
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/0c43fd083c81d5a8aea9103363270059.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015235420" class="list-group-item ">
+                            <a href="#">A) Sólo I.</a>
+                        </li>
+                        <li id="015235410" class="list-group-item ">
+                            <a href="#">B) I, II y III.</a>
+                        </li>
+                                                    <li id="015235431" class="list-group-item ">
+                                <a href="#">C) II y III.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_17">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_18">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        18. Que es lo que debe hacer antes o en un cruce especialmente si usted quiere virar a la derecha al encontrarse con un ciclista:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/8405d5e8005cc245f9e7d92a23ca174d.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01592530" class="list-group-item ">
+                            <a href="#">A) Tocar la bocina para advertir su presencia y así evitar un accidente</a>
+                        </li>
+                        <li id="01592510" class="list-group-item ">
+                            <a href="#">B) Adelantarlo rápidamente para evitar un accidente</a>
+                        </li>
+                                                    <li id="01592521" class="list-group-item ">
+                                <a href="#">C) No adelantarlo y esperar que éste haya cruzado la intersección, ademas No se confíe si un ciclista no señaliza que va a virar. Cuando vaya tras uno de ellos esté especialmente atento antes de los cruces.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_18">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_19">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        19. ¿Cuál de los siguientes elementos influyen al momento de elegir un sistema de retención infantil (Sri)?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/c573f62c80442109c2b026075e869d73.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015254210" class="list-group-item ">
+                            <a href="#">A) Extensión y duración del viaje.</a>
+                        </li>
+                        <li id="015254220" class="list-group-item ">
+                            <a href="#">B) Sexo del niño.</a>
+                        </li>
+                                                    <li id="015254231" class="list-group-item ">
+                                <a href="#">C) Características del vehículo.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_19">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_20">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        20. ¿Un niño/a debe usar alzador cuando?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/ca7a8f15170a25100a2a5a0156a04d58.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01593211" class="list-group-item ">
+                            <a href="#">A) Cuando el niño/a no alcanza la altura necesaria para utilizar el cinturón de seguridad de tres puntos del auto.</a>
+                        </li>
+                        <li id="01593230" class="list-group-item ">
+                            <a href="#">B) Cuando su peso es inferior a los 29 kilos</a>
+                        </li>
+                                                    <li id="01593220" class="list-group-item ">
+                                <a href="#">C) Cuando tiene entre 1 año a 3 años</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_20">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_21">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        21. ¿Qué deberías hacer si te encuentras con una persona ciclista antes o en un cruce y planeas virar a la derecha?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/9f9ac7460ca585b7c486499665e46e4d.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015297110" class="list-group-item ">
+                            <a href="#">A) Adelantarla rápidamente antes de llegar al cruce.</a>
+                        </li>
+                        <li id="015297121" class="list-group-item ">
+                            <a href="#">B) Esperar a que la persona ciclista haya pasado la intersección antes de virar.</a>
+                        </li>
+                                                    <li id="015297130" class="list-group-item ">
+                                <a href="#">C) Tocar la bocina para que la persona ciclista se detenga y puedas adelantarla.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_21">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_22">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        22. En la imagen se observa un auto que pretende virar hacia la derecha en una intersección donde existe una ciclovía. Por la ciclovía se aproxima un ciclista. ¿Qué debería hacer la persona que conduce el auto?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/3e9e3045590a2eb7507887c89ae199e5.webp" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015338331" class="list-group-item ">
+                            <a href="#">A) Ceder el paso al ciclista, esperar a que pase con seguridad y luego completar el viraje.</a>
+                        </li>
+                        <li id="015338310" class="list-group-item ">
+                            <a href="#">B) Acelerar para virar antes de que el ciclista alcance el cruce.</a>
+                        </li>
+                                                    <li id="015338320" class="list-group-item ">
+                                <a href="#">C) Tocar la bocina para advertir al ciclista que detenga su marcha.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_22">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_23">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        23. ¿Por qué debes prestar especial atención en zonas rurales, especialmente en las curvas a la derecha?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/7050bf74bc8daf859486beaaaf8408cd.webp" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015296621" class="list-group-item ">
+                            <a href="#">A) Porque es más frecuente encontrar personas a caballo en estas zonas.</a>
+                        </li>
+                        <li id="015296630" class="list-group-item ">
+                            <a href="#">B) Porque las señales de tránsito son menos visibles en estas áreas.</a>
+                        </li>
+                                                    <li id="015296610" class="list-group-item ">
+                                <a href="#">C) Porque las curvas a la derecha suelen ser más cerradas.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_23">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_24">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        24. De los siguientes usuarios de las vías públicas, ¿Quiénes serán los más vulnerables a los accidentes de transito?      I) Los niños     II) Motociclistas     III) Personas ancianas o ebrias
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/e0acdfeb8b7c8fc1361f47d6bd7780bd.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015169220" class="list-group-item ">
+                            <a href="#">A) Sólo III.</a>
+                        </li>
+                        <li id="015169211" class="list-group-item ">
+                            <a href="#">B) I, II y III.</a>
+                        </li>
+                                                    <li id="015169230" class="list-group-item ">
+                                <a href="#">C) Sólo I.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_24">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_25">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        25. Si Carabineros me fiscaliza y mi sistema de retención infantil no tiene la certificación, ¿me va a multar?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/2e1433767e28e4a8f59e0365cf5c2244.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">21</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015101621" class="list-group-item ">
+                            <a href="#">A) No.</a>
+                        </li>
+                        <li id="015101610" class="list-group-item ">
+                            <a href="#">B) Sí.</a>
+                        </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_25">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_26">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        26. Las siguientes siglas (ISOFIX y LATCH) corresponde a:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/f9daa494a4d6a66f5546912f262d1c9f.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015154920" class="list-group-item ">
+                            <a href="#">A) Sistemas de frenado.</a>
+                        </li>
+                        <li id="015154911" class="list-group-item ">
+                            <a href="#">B) Sistemas de anclajes para sistemas de retención infantil.</a>
+                        </li>
+                                                    <li id="015154930" class="list-group-item ">
+                                <a href="#">C) Sistemas de cinturones de seguridad.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_26">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_27">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        27. ¿En qué casos se permite que un menor de 12 años viaje en el asiento delantero de un vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/bf1d244acca8585debca10a2f4680cba.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015297721" class="list-group-item ">
+                            <a href="#">A) Sólo en vehículos de cabina simple</a>
+                        </li>
+                        <li id="015297730" class="list-group-item ">
+                            <a href="#">B) Cuando el menor usa un SRI adecuado</a>
+                        </li>
+                                                    <li id="015297710" class="list-group-item ">
+                                <a href="#">C) Nunca se permite</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_27">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_28">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        28. ¿Qué debes hacer al conducir si sospechas que un peatón pueda tener problemas de movilidad o audición?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/0077edbf713c415345d0fb5c4e72880b.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015295210" class="list-group-item ">
+                            <a href="#">A) Aumentar la velocidad para pasar rápidamente y evitar problemas.</a>
+                        </li>
+                        <li id="015295221" class="list-group-item ">
+                            <a href="#">B) Reducir siempre tu velocidad, manejar con cuidado y demostrar consideración hacia las personas mayores o en situación de discapacidad.</a>
+                        </li>
+                                                    <li id="015295230" class="list-group-item ">
+                                <a href="#">C) Tocar la bocina para alertar a los peatones y asegurarte de que te escuchen.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_28">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_29">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        29. ¿Cuándo se debe comenzar a utilizar un Sistema de Retención Infantil (SRI) para niñas y niños?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/6d88e75217aae1c0db3c7b496c630bc3.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015298120" class="list-group-item ">
+                            <a href="#">A) Desde que la niña o niño comienza a caminar.</a>
+                        </li>
+                        <li id="015298110" class="list-group-item ">
+                            <a href="#">B) Solo cuando la niña o niño tiene más de un año.</a>
+                        </li>
+                                                    <li id="015298131" class="list-group-item ">
+                                <a href="#">C) Desde el primer viaje, es decir, desde que nacen.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_29">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_30">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        30. ¿Cómo seleccionamos el Sistema de Retención Infantil de un niño?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/2c3094bcae93b2ca68afe182b35f77ca.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01593120" class="list-group-item ">
+                            <a href="#">A) Peso, altura y sexo del niño</a>
+                        </li>
+                        <li id="01593111" class="list-group-item ">
+                            <a href="#">B) Peso, altura y edad del niño</a>
+                        </li>
+                                                    <li id="01593130" class="list-group-item ">
+                                <a href="#">C) Altura y edad del niño</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_30">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_31">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        31. Cuando nos aproximemos a un colegio cuando los niños estén saliendo de las clases. ¿Qué deberemos tener en cuenta?         I) Que los niños pueden jugar traviesamente y bajar a la calzada.     II) Que los niños pueden cruzar inesperadamente la calzada.     III) No deberemos tener nada en cuenta porque los niños saben que no deben bajar a la calzada en forma sorpresiva.
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/800a5740798ba13b7b1bb9049a6c7a43.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01562930" class="list-group-item ">
+                            <a href="#">A) Sólo II y III.</a>
+                        </li>
+                        <li id="01562920" class="list-group-item ">
+                            <a href="#">B) Sólo III.</a>
+                        </li>
+                                                    <li id="01562911" class="list-group-item ">
+                                <a href="#">C) Sólo I y II.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_31">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_32">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        32. ¿Qué se debe considerar al comprar un Sistema de Retención Infantil (SRI)?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/1a939ee590efdfe16985743d108e861e.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015101520" class="list-group-item ">
+                            <a href="#">A) Que el sistema de retención infantil sea compatible con el vehículo según el tamaño y el sistema de anclaje disponible en el auto (isofix, latch o cinturón de seguridad).</a>
+                        </li>
+                        <li id="015101531" class="list-group-item ">
+                            <a href="#">B) Ambas mencionadas.</a>
+                        </li>
+                                                    <li id="015101510" class="list-group-item ">
+                                <a href="#">C) Que sea el sistema de retención infantil adecuado según edad, talla, peso y contextura física del niño/a.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_32">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_33">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        33. ¿Cómo debe viajar un niño menor de 8 años en un vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/fedae07244b0409ea49c8880ae32e978.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015152710" class="list-group-item ">
+                            <a href="#">A) En el asiento delantero con air bag.</a>
+                        </li>
+                        <li id="015152731" class="list-group-item ">
+                            <a href="#">B) En el asiento trasero en silla de seguridad.</a>
+                        </li>
+                                                    <li id="015152720" class="list-group-item ">
+                                <a href="#">C) En el asiento trasero con cinturón de seguridad.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_33">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_34">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        34. ¿Se pueden instalar 3 sillas de seguridad para niños en la parte trasera del vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/f0d5e135e35897b3954de65b91708d97.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">12</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015101811" class="list-group-item ">
+                            <a href="#">A) Verdadero.</a>
+                        </li>
+                        <li id="015101820" class="list-group-item ">
+                            <a href="#">B) Falso.</a>
+                        </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_34">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_35">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        35. ¿Desde qué edad un niño debe utilizar un SRI (sistema de retención infantil)?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/4d13ba46ff54906831bf1f2df635672d.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="015239030" class="list-group-item ">
+                            <a href="#">A) Desde los 6 meses en adelante</a>
+                        </li>
+                        <li id="015239011" class="list-group-item ">
+                            <a href="#">B) Desde los 0 años</a>
+                        </li>
+                                                    <li id="015239020" class="list-group-item ">
+                                <a href="#">C) Desde que pueden mover el cuello</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_35">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                            
+            <div class="text-end mb-2">
+                <input type="hidden" value="1" id="status_role" />
+<div class="text-center mb-5">
+  <button id="clic" class="btn btn-primary btn-lg">Corregir Examen</button>
+</div>
+</div>
+<div class="modal fade" id="result-modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Resultado del Examen</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body" id="result-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary" onclick="location.reload()">Repetir</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="vendor/jquery.min.js"></script>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script>
+$(document).on("click", ".test_simple li", function(e) {
+  e.preventDefault();
+  $(this).closest(".test_simple").find("li").removeClass("active");
+  $(this).addClass("active");
+});
+function corregir_test(modeOrStep) {
+  var all = (modeOrStep === "all");
+  var start = all ? 1 : modeOrStep;
+  var end   = all ? 35 : modeOrStep;
+  var aciertos = 0, fallos = 0;
+  for (var q = start; q <= end; q++) {
+    var $quest = $("#quest_" + q + " .test_simple > li");
+    var selectedVal = 0, correctVal = 0, totalCorrect = 0;
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      if (val > 0) { correctVal = val; totalCorrect++; }
+    });
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      var $li = $(this);
+      var msg = "";
+      if ($li.hasClass("active")) {
+        if (val === 0) { $li.addClass("failq"); msg = "<span class=\"badge bg-danger msg_test\">Incorrecta</span>"; }
+        else { $li.addClass("passq"); selectedVal = val; msg = "<span class=\"badge bg-success msg_test\">Correcta</span>"; }
+      } else {
+        if (val === 0) {}
+        else if (val > 1) { $li.addClass("warq"); msg = "<span class=\"badge bg-warning text-dark msg_test\">Te olvidaste</span>"; }
+        else { $li.addClass("passq"); msg = "<span class=\"badge bg-success msg_test\">Correcta</span>"; }
+      }
+      if (msg && !$li.find(".msg_test").length) $li.append(msg);
+    });
+    if (selectedVal === correctVal && correctVal > 0) {
+      $("#quest_bar_" + q).addClass("passq");
+      aciertos += (totalCorrect > 1 ? 2 : 1);
+    } else {
+      $("#quest_bar_" + q).addClass("failq");
+      fallos++;
+    }
+  }
+  if (!all) return false;
+  var pct = Math.round((aciertos / 35) * 100);
+  var passed = aciertos >= 24;
+  $("#result-body").html("<p><strong>Aciertos:</strong> " + aciertos + " / 35 (" + pct + "%)</p>" +
+    "<p><strong>Fallos:</strong> " + fallos + "</p>" +
+    "<p class=\"fw-bold " + (passed ? "text-success" : "text-danger") + "\">" + (passed ? "APROBADO" : "REPROBADO") + "</p>");
+  new bootstrap.Modal(document.getElementById("result-modal")).show();
+  $("#clic").hide();
+}
+$("#clic").on("click", function() { corregir_test("all"); });
+</script>
+</body>
+</html>

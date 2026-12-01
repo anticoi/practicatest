@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practicatest Clase B - Examen Local</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background: #f5f5f5; padding-bottom: 60px; }
+.card { margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.test_simple { list-style: none; padding: 0; }
+.test_simple li { padding: 12px 16px; margin-bottom: 6px; border: 1px solid #dee2e6; border-radius: 6px; cursor: pointer; background: #fff; transition: all .15s; }
+.test_simple li:hover { background: #e9ecef; }
+.test_simple li.active { background: #cfe2ff; border-color: #0d6efd; font-weight: 600; }
+.test_simple li.passq { background: #d1e7dd; border-color: #198754; }
+.test_simple li.failq { background: #f8d7da; border-color: #dc3545; }
+.test_simple li.warq { background: #fff3cd; border-color: #ffc107; }
+.msg_test { margin-left: 8px; font-size: .85rem; }
+.watermarked img { max-width: 100%; border-radius: 6px; }
+#progress-bar { position: sticky; top: 0; z-index: 1000; background: #fff; padding: 10px 0; border-bottom: 1px solid #dee2e6; }
+#progress-bar ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; padding: 0; margin: 0; }
+#progress-bar li { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e9ecef; font-size: .8rem; font-weight: 600; }
+#progress-bar li.passq { background: #198754; color: #fff; }
+#progress-bar li.failq { background: #dc3545; color: #fff; }
+</style>
+</head>
+<body>
+<div class="container">
+<div id="progress-bar"><ul>
+<li id="quest_bar_1">1</li>
+<li id="quest_bar_2">2</li>
+<li id="quest_bar_3">3</li>
+<li id="quest_bar_4">4</li>
+<li id="quest_bar_5">5</li>
+<li id="quest_bar_6">6</li>
+<li id="quest_bar_7">7</li>
+<li id="quest_bar_8">8</li>
+<li id="quest_bar_9">9</li>
+<li id="quest_bar_10">10</li>
+<li id="quest_bar_11">11</li>
+<li id="quest_bar_12">12</li>
+<li id="quest_bar_13">13</li>
+<li id="quest_bar_14">14</li>
+<li id="quest_bar_15">15</li>
+<li id="quest_bar_16">16</li>
+<li id="quest_bar_17">17</li>
+<li id="quest_bar_18">18</li>
+<li id="quest_bar_19">19</li>
+<li id="quest_bar_20">20</li>
+<li id="quest_bar_21">21</li>
+<li id="quest_bar_22">22</li>
+<li id="quest_bar_23">23</li>
+<li id="quest_bar_24">24</li>
+<li id="quest_bar_25">25</li>
+<li id="quest_bar_26">26</li>
+<li id="quest_bar_27">27</li>
+<li id="quest_bar_28">28</li>
+<li id="quest_bar_29">29</li>
+<li id="quest_bar_30">30</li>
+<li id="quest_bar_31">31</li>
+<li id="quest_bar_32">32</li>
+<li id="quest_bar_33">33</li>
+<li id="quest_bar_34">34</li>
+<li id="quest_bar_35">35</li>
+</ul></div>
+<h1 class="my-4">Test Inteligente Clase B <small class="text-muted fs-5">(Examen Local)</small></h1>
+
+<div class="card" id="quest_1">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Cuáles son los síntomas más comunes que indican un problema en el sistema de dirección de mi vehículo?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/666d85b5e4648940839ffdb95da927ea.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012244510" class="list-group-item">A) El volante está desajustado.</li>
+          <li id="012244520" class="list-group-item">B) Le falta aceite al motor.</li>
+          <li id="012244531" class="list-group-item">C) Le falta presión de aire a una rueda delantera.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_1" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_2">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué acción es recomendable realizar si llevas gafas de sol puestas al ingresar a un túnel?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/1cb0970b83f4366a5b6f00c42661a3f5.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="017281611" class="list-group-item">A) Quitártelas</li>
+          <li id="017281620" class="list-group-item">B) Ajustarlas</li>
+          <li id="017281630" class="list-group-item">C) Cambiar a gafas de sol</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_2" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_3">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Si estás tomando remedios que probablemente afectarán su conducción. ¿Qué deberías hacer usted?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/a83b51d543066385aa25ab272d5205c5.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014220030" class="list-group-item">A) Conducir sólo distancias cortas</li>
+          <li id="014220010" class="list-group-item">B) Limitar su conducción, sólo a viajes esenciales</li>
+          <li id="014220021" class="list-group-item">C) Consultar a su médico tratante</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_3" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_4">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Cómo se debe comprobar el nivel de aceite del motor?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/281801dfea80d74d00f619d5bc9b5b8b.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01270821" class="list-group-item">A) Con el motor parado.</li>
+          <li id="01270810" class="list-group-item">B) Con el motor en marcha.</li>
+          <li id="01270830" class="list-group-item">C) Con el vehículo levemente inclinado.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_4" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_5">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Qué debemos hacer cuando nos aproximamos a un cruce peatonal marcado en la vía:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/0109fcfaade07e1cbbb062021f1b9469.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014109910" class="list-group-item">A) Acelerar para pasar más rápido</li>
+          <li id="014109920" class="list-group-item">B) Tocar la bocina para alertar al peatón que no se baje de la vereda</li>
+          <li id="014109931" class="list-group-item">C) Reducir la velocidad</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_5" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_6">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Con respecto al Líquido de freno: I) Revísalo periódicamente según las indicaciones de fabricante II) El líquido de freno no se consume y si disminuye es porque hay algún defecto mecánico III) Si el nivel está bajo, puede causar un siniestro.</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/ecbfe57b0b75c951744580a55a9847b3.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012204110" class="list-group-item">A) Sólo III</li>
+          <li id="012204131" class="list-group-item">B) I, II y III.</li>
+          <li id="012204120" class="list-group-item">C) Sólo I</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_6" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_7">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Usted está a punto de conducir, pero se siente enfermo. Usted debería...</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/4d18f106606aaaf7c5c1c02f2bcf57bb.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01330731" class="list-group-item">A) No conducir.</li>
+          <li id="01330720" class="list-group-item">B) Acortar el viaje si puede.</li>
+          <li id="01330710" class="list-group-item">C) Tomar una medicina antes de conducir.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_7" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_8">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>En relación a la licencia Clase B, es correcto afirmar que:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/72c805e2d4fcc2684eebc7742a036678.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="019220511" class="list-group-item">A) Puedes transportar un máximo de 9 personas y además un remolque que no supere la tara del vehículo</li>
+          <li id="019220530" class="list-group-item">B) Puedes transportar un máximo de 6 personas y además un remolque que no supere la tara del vehículo</li>
+          <li id="019220520" class="list-group-item">C) Puedes transportar un máximo de 4 personas y además un remolque que supere la tara del vehículo</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_8" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_9">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿En qué rango de edades se percibe con mayor intensidad los efectos del alcohol?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/dbe03ae70df3eb7932cf6f5982b94265.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014216911" class="list-group-item">A) Menores de 18 años y mayores de 65 años.</li>
+          <li id="014216920" class="list-group-item">B) Todas las personas se ven afectadas de la misma forma.</li>
+          <li id="014216930" class="list-group-item">C) Entre 18 años y 40 años.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_9" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_10">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Cuál es el color de fondo de la señalización informativa de autopistas?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/80123867745094bbd8f0a17b53c585a6.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01962430" class="list-group-item">A) Café o blanca.</li>
+          <li id="01962421" class="list-group-item">B) Azul o verde.</li>
+          <li id="01962410" class="list-group-item">C) Blanco y rojo.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_10" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_11">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué mecanismo auxiliar ayuda a reducir el esfuerzo necesario para girar el volante?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/2261c563466ace5c960bb843940b1283.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012282521" class="list-group-item">A) Servodirección</li>
+          <li id="012282530" class="list-group-item">B) Transmisión automática</li>
+          <li id="012282510" class="list-group-item">C) Servofreno</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_11" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_12">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Puede evitar el conductor un siniestro de tránsito causado por el mal estado del vehículo?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/bbca3450118520b49457ad4039a676dd.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="011206911" class="list-group-item">A) Si, porqué el estado del vehículo depende, en gran medida, de él.</li>
+          <li id="011206920" class="list-group-item">B) No, porqué el mantenimiento del vehículo no afecta a los siniestros.</li>
+          <li id="011206930" class="list-group-item">C) No, una falla mecánica es siempre imprevisible e inevitable.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_12" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_13">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Usted va conduciendo en la ciudad por una calle con 2 pistas en sentido único de tránsito. A menos que alguna señal le indique otra cosa, usted no debe exceder los ...</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/69b928156eabede9e56a431fb38c00ee.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01637431" class="list-group-item">A) 50 km/hr</li>
+          <li id="01637410" class="list-group-item">B) 30 km/hr</li>
+          <li id="01637420" class="list-group-item">C) 60 km/hr</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_13" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_14">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Voy a 60 Km/h y se enciende la luz de la presión de aceite, yo debo:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/59051a936ee83fa7565c1e42dc60ec22.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012243230" class="list-group-item">A) Conducir a menor velocidad.</li>
+          <li id="012243221" class="list-group-item">B) Detener el motor.</li>
+          <li id="012243210" class="list-group-item">C) Acelerar para que lubrique más rápido.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_14" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_15">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué es un vehículo de emergencia?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/a37d085857816b6a6b244d5362a88ccc.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="010258111" class="list-group-item">A) Este tipo de vehículos podrán pertenecer al Cuerpo de Carabineros de Chile, Cuerpo de Bomberos y también como ambulancias de instituciones fiscales. También se considerarán así a las ambulancias de establecimientos particulares que cuenten con el permiso otorgado por la autoridad que sea competente.</li>
+          <li id="010258120" class="list-group-item">B) Se trata de un automóvil de uso público destinado al transporte de personas.</li>
+          <li id="010258130" class="list-group-item">C) Se trata de un vehículo a motor, destinado al transporte público y remunerado de personas. Se exceptúan de esta clasificación aquellos taxis que no efectúen servicios colectivos.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_15" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_16">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>En la imagen se observa un auto que pretende virar hacia la derecha en una intersección donde existe una ciclovía. Por la ciclovía se aproxima un ciclista. ¿Qué debería hacer la persona que conduce el auto?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/3e9e3045590a2eb7507887c89ae199e5.webp" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="015338310" class="list-group-item">A) Acelerar para virar antes de que el ciclista alcance el cruce.</li>
+          <li id="015338320" class="list-group-item">B) Tocar la bocina para advertir al ciclista que detenga su marcha.</li>
+          <li id="015338331" class="list-group-item">C) Ceder el paso al ciclista, esperar a que pase con seguridad y luego completar el viraje.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_16" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_17">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Aumentan el consumo, y por lo tanto la contaminación:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/d1d3af4145df92654dbcad2b645f15c9.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="018124510" class="list-group-item">A) Llenado de combustible</li>
+          <li id="018124521" class="list-group-item">B) Un mantenimiento deficiente (lubricación inadecuada, presión baja de los neumáticos, etc.).</li>
+          <li id="018124530" class="list-group-item">C) Salir en la marcha adecuada, sin mantener el embrague presionado por tiempo prolongado, y sin acelerar bruscamente.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_17" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_18">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Frente a problemas en la vía u otros conductores, uno debe:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/dbdc5a7e250bb626fdc3cce6934c7680.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014250030" class="list-group-item">A) Reprimir todo sentimiento.</li>
+          <li id="014250021" class="list-group-item">B) Autocontrolar las reacciones.</li>
+          <li id="014250010" class="list-group-item">C) Reaccionar para botar la ira.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_18" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_19">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>En un automóvil, ¿sobre qué ruedas actúa el freno de servicio o freno de pié?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/163a1fd0d32427ffefe28f2362756af1.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01275020" class="list-group-item">A) Sobre las delanteras</li>
+          <li id="01275011" class="list-group-item">B) Sobre todas las ruedas</li>
+          <li id="01275030" class="list-group-item">C) Sobre las traseras</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_19" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_20">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué tipo de alteraciones de comportamiento puede experimentar una persona fatigada al volante?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/7cbe8a9b78a832ded66e4176e5473ad1.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014293730" class="list-group-item">A) La persona aumenta su atención al entorno y reduce la velocidad.</li>
+          <li id="014293721" class="list-group-item">B) La persona comienza a conducir de forma automática, asume mayores riesgos y puede volverse más nerviosa o irritable</li>
+          <li id="014293710" class="list-group-item">C) La persona se vuelve más calmada y reduce los riesgos al volante.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_20" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_21">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>De las siguientes afirmaciones sobre la visión, ¿Cuál o cuáles es(son) verdadera(s)? I) El tener una buena visión es imprescindible para poder captar las diversas situaciones que se presentan al conducir. II) Existe un alto riesgo de que los conductores cuyo campo visual no es lo suficientemente amplio, no alcancen a reaccionar a tiempo ante peligros provenientes de los lados. III) Si usted conduce durante un largo tiempo en condiciones difíciles, puede tener problemas para apreciar correctamente lo que ve y, por lo tanto, tomar decisiones equivocadas. IV) Las personas jóvenes son más sensibles a la luz deslumbrante que los mayores.</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/cd72ceeba6782e433a1d2f49eb01bbc9.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01429620" class="list-group-item">A) II y IV.</li>
+          <li id="01429611" class="list-group-item">B) I, II y III</li>
+          <li id="01429630" class="list-group-item">C) Todas las mencionadas.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_21" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_22">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Puedo reconocer los tipos de vehículos, en la oscuridad, fijándome en:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/c0b9624b9e099f3084653a8570ff8a72.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="017248610" class="list-group-item">A) Las formas.</li>
+          <li id="017248630" class="list-group-item">B) Las vías.</li>
+          <li id="017248621" class="list-group-item">C) Las luces.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_22" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_23">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Las cosas se reconocen con la vision:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/85e383d812ebc523a13a2e40b8b3dcce.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014138930" class="list-group-item">A) Indirecta.</li>
+          <li id="014138911" class="list-group-item">B) Directa</li>
+          <li id="014138920" class="list-group-item">C) Periférica</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_23" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_24">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿De qué factores depende la distancia de frenado de un vehículo?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/9d8cfba19de1df71ce892396fae884a3.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012288610" class="list-group-item">A) Solo de la velocidad y del estado de los frenos.</li>
+          <li id="012288621" class="list-group-item">B) De la velocidad, el estado de la calzada, la pendiente, el estado de los frenos y neumáticos, y la forma de frenar.</li>
+          <li id="012288630" class="list-group-item">C) Solo del estado de la calzada y de los neumáticos.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_24" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_25">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>En un camino muy transitado usted desea adelantar a un camión con remolque que va lentamente delante suyo, ¿qué debería hacer usted?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/78f6367ba108ae38a884f16a83a07d2f.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01634420" class="list-group-item">A) Esperar atrás del camión hasta que su conductor le indique que puede adelantarlo.</li>
+          <li id="01634411" class="list-group-item">B) Mantenerse bien atrás del camión hasta que pueda ver que tiene espacio suficiente como para adelantarlo.</li>
+          <li id="01634430" class="list-group-item">C) Seguir muy de cerca al camión desplazándose permanentemente hacia el centro de la calzada para poder ver hacia adelante.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_25" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_26">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Cuál de las siguientes afirmaciones es verdadera con respecto al cinturón de seguridad?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/87a4db68765297b598af73cb969f436b.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01225820" class="list-group-item">A) Los air-bags (o bolsas de aire) reemplazan ventajosamente al cinturón de seguridad.</li>
+          <li id="01225811" class="list-group-item">B) El cinturón de seguridad disminuye las posibilidades de sufrir lesiones en un accidente.</li>
+          <li id="01225830" class="list-group-item">C) Para quienes viajan en el asiento trasero de un automóvil el cinturón de seguridad no les presta utilidad.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_26" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_27">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Luego de pasar sobre un gran charco de agua, ¿Qué parte del automóvil es conveniente accionar repetidamente y en forma suave, para que el calor producido por el roce evapore la humedad?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/c5d8ed3ba04dc9b9be1e25e325c43b2b.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="017224720" class="list-group-item">A) El embrague</li>
+          <li id="017224711" class="list-group-item">B) El pedal de freno</li>
+          <li id="017224730" class="list-group-item">C) La palanca de cambios.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_27" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_28">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué sucede con los ciclos en cuanto a los espejos retrovisores?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/4403f8a50e51e71dc7e0b0861e4512f2.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="015279710" class="list-group-item">A) Tienen espejos laterales grandes</li>
+          <li id="015279721" class="list-group-item">B) No tienen espejos retrovisores</li>
+          <li id="015279730" class="list-group-item">C) Tienen espejos retrovisores más pequeños que los vehículos</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_28" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_29">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Cuál de las siguientes opciones corresponden a un mito, y no es verdadera al consumo del alcohol?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/b9091c27d70a26dd2660d32287dbadbf.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014158030" class="list-group-item">A) Consumir alcohol con el estomago vació aumenta su velocidad de absorción en el cuerpo humano</li>
+          <li id="014158010" class="list-group-item">B) Beber una copa de vino disminuye la capacidad de una persona al conducir</li>
+          <li id="014158021" class="list-group-item">C) Tomar cafe luego de haber ingerido alcohol permite que su efecto en la sangre disminuye</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_29" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_30">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>En relación a los frenos en un vehículo, ¿Cuál afirmación es INCORRECTA?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/2d0f80c9a12c8d44c9a023b91b5c22bc.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="012228710" class="list-group-item">A) Los vehículos tienen dos sistemas de frenos, que actúan independientemente uno del otro.</li>
+          <li id="012228731" class="list-group-item">B) Los vehículos tienen tres sistemas de frenos, que actúan en forma conjunta a través de un proceso automatizado.</li>
+          <li id="012228720" class="list-group-item">C) Los vehículos equipados con ABS no pierden el control de la dirección en frenadas intempestivas.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_30" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_31">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Marque las alternativas correctas que estableció la ley Emilia como sanción: I) Conductores que se niegan injustificadamente a realizar el alcohotest o la alcoholemia. II) Conductores que se fugan del lugar del accidente. III) Lesionar gravemente o provocar la muerte de una persona conduciendo en estado de ebriedad</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/cdb89f15667af18f67eb4c1323c8848e.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014102220" class="list-group-item">A) Sólo III.</li>
+          <li id="014102231" class="list-group-item">B) I, II y III.</li>
+          <li id="014102210" class="list-group-item">C) Sólo I y II.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_31" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_32">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Por qué es importante mostrar y fomentar actitudes responsables y positivas al conducir?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/ec50bff8949ee8463424ee474d679784.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014290330" class="list-group-item">A) Porque te ayuda a evitar cualquier tipo de responsabilidad en caso de un siniestro.</li>
+          <li id="014290320" class="list-group-item">B) Porque te permite conducir más rápido sin preocuparte por los demás.</li>
+          <li id="014290311" class="list-group-item">C) Porque te convierte en una persona conductora autónoma y segura, respetando las reglas básicas de seguridad de tránsito.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_32" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_33">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>La información llega al conductor desde su entorno y de su mismo cuerpo. En la recogida de la información se ven implicados los sentidos, marque las afirmaciones Incorrectas:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/3680fcd331fd2a678aa47c58f1f82871.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="014122211" class="list-group-item">A) La vista. Es el sentido que tiene menos importancia, puesto que es el que más participa en la recogida de información, más del 0,5%.</li>
+          <li id="014122220" class="list-group-item">B) El olfato. Puede indicar alguna avería en el sistema de frenado o de los neumáticos.</li>
+          <li id="014122230" class="list-group-item">C) El oído. Interviene en el propio proceso de conducir: revoluciones del motor para cambiar de marcha, vehículos de emergencia que se aproximan, vehículos a alta velocidad, etc. El oído es fundamental para el empleo de señales acústicas, tanto del propio vehículo (señalizadores), como de otros usuarios.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_33" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_34">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>¿Qué significa esta señal?</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/9c59afe9e61b3000b818addda0903c24.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01947221" class="list-group-item">A) Cruce de peatones.</li>
+          <li id="01947230" class="list-group-item">B) Niños jugando.</li>
+          <li id="01947210" class="list-group-item">C) Zona de escuela.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_34" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" id="quest_35">
+  <div class="card-body">
+    <div class="row">
+      <div class="col-lg-8">
+        <h4>Un vehiculo con un buen mantenimiento, provoca:</h4>
+        <div class="watermarked mb-3"><img src="https://practicatest.cl/static/img/test/CL/e0161d1446a159931207124107719da2.jpg" /></div>
+        <ul class="list-group test_simple mb-2">
+          <li id="01897820" class="list-group-item">A) Consume mas combustible.</li>
+          <li id="01897811" class="list-group-item">B) Consume menos combustible.</li>
+          <li id="01897830" class="list-group-item">C) Emite más contaminantes</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <a id="pregunta_step_35" class="bt-corregir-step btn btn-success" href="#">Corregir pregunta</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="text-center mb-5">
+  <button id="clic" class="btn btn-primary btn-lg">Corregir Examen</button>
+</div>
+</div>
+
+<div class="modal fade" id="result-modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Resultado del Examen</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body" id="result-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary" onclick="location.reload()">Repetir</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+$(document).on('click', '.test_simple li', function(e) {
+  e.preventDefault();
+  $(this).closest('.test_simple').find('li').removeClass('active');
+  $(this).addClass('active');
+});
+
+$(document).on('click', '.bt-corregir-step', function(e) {
+  e.preventDefault();
+  var step = parseInt(this.id.split('_')[2]);
+  corregir_test(step);
+});
+
+function corregir_test(modeOrStep) {
+  var all = (modeOrStep === 'all');
+  var start = all ? 1 : modeOrStep;
+  var end   = all ? 35 : modeOrStep;
+  var aciertos = 0, fallos = 0;
+
+  for (var q = start; q <= end; q++) {
+    var $quest = $('#quest_' + q + ' .test_simple > li');
+    var selectedVal = 0, correctVal = 0, totalCorrect = 0;
+
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      if (val > 0) { correctVal = val; totalCorrect++; }
+    });
+
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      var $li = $(this);
+      var msg = '';
+      if ($li.hasClass('active')) {
+        if (val === 0) {
+          $li.addClass('failq');
+          msg = '<span class="badge bg-danger msg_test">Incorrecta</span>';
+        } else {
+          $li.addClass('passq');
+          selectedVal = val;
+          msg = '<span class="badge bg-success msg_test">Correcta</span>';
+        }
+      } else {
+        if (val === 0) {
+        } else if (val > 1) {
+          $li.addClass('warq');
+          msg = '<span class="badge bg-warning text-dark msg_test">Te olvidaste</span>';
+        } else {
+          $li.addClass('passq');
+          msg = '<span class="badge bg-success msg_test">Correcta</span>';
+        }
+      }
+      if (msg && !$li.find('.msg_test').length) $li.append(msg);
+    });
+
+    if (selectedVal === correctVal && correctVal > 0) {
+      $('#quest_bar_' + q).addClass('passq');
+      aciertos += (totalCorrect > 1 ? 2 : 1);
+    } else {
+      $('#quest_bar_' + q).addClass('failq');
+      fallos++;
+    }
+    $('#pregunta_step_' + q).hide();
+  }
+
+  if (!all) return false;
+
+  var pct = Math.round((aciertos / 35) * 100);
+  var passed = aciertos >= 24;
+  $('#result-body').html('<p><strong>Aciertos:</strong> ' + aciertos + ' / 35 (' + pct + '%)</p>' +
+    '<p><strong>Fallos:</strong> ' + fallos + '</p>' +
+    '<p class="fw-bold ' + (passed ? 'text-success' : 'text-danger') + '">' + (passed ? 'APROBADO' : 'REPROBADO') + '</p>');
+  new bootstrap.Modal(document.getElementById('result-modal')).show();
+  $('#clic').hide();
+}
+
+$('#clic').on('click', function() { corregir_test('all'); });
+</script>
+</body>
+</html>

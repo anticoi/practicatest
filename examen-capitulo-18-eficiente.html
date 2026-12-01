@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practicatest Clase B - Cap 18: Conducción Eficiente</title>
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background: #f5f5f5; padding-bottom: 60px; }
+.card { margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.test_simple { list-style: none; padding: 0; }
+.test_simple li { padding: 12px 16px; margin-bottom: 6px; border: 1px solid #dee2e6; border-radius: 6px; cursor: pointer; background: #fff; transition: all .15s; }
+.test_simple li:hover { background: #e9ecef; }
+.test_simple li.active { background: #cfe2ff; border-color: #0d6efd; font-weight: 600; }
+.test_simple li.passq { background: #d1e7dd; border-color: #198754; }
+.test_simple li.failq { background: #f8d7da; border-color: #dc3545; }
+.test_simple li.warq { background: #fff3cd; border-color: #ffc107; }
+.msg_test { margin-left: 8px; font-size: .85rem; }
+.watermarked img { max-width: 100%; border-radius: 6px; }
+#progress-bar { position: sticky; top: 0; z-index: 1000; background: #fff; padding: 10px 0; border-bottom: 1px solid #dee2e6; }
+#progress-bar ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; padding: 0; margin: 0; }
+#progress-bar li { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e9ecef; font-size: .8rem; font-weight: 600; }
+#progress-bar li.passq { background: #198754; color: #fff; }
+#progress-bar li.failq { background: #dc3545; color: #fff; }
+</style>
+</head>
+<body>
+<div class="container">
+<div id="progress-bar"><ul>
+<li id="quest_bar_1">1</li><li id="quest_bar_2">2</li><li id="quest_bar_3">3</li><li id="quest_bar_4">4</li><li id="quest_bar_5">5</li>
+<li id="quest_bar_6">6</li><li id="quest_bar_7">7</li><li id="quest_bar_8">8</li><li id="quest_bar_9">9</li><li id="quest_bar_10">10</li>
+<li id="quest_bar_11">11</li><li id="quest_bar_12">12</li><li id="quest_bar_13">13</li><li id="quest_bar_14">14</li><li id="quest_bar_15">15</li>
+<li id="quest_bar_16">16</li><li id="quest_bar_17">17</li><li id="quest_bar_18">18</li><li id="quest_bar_19">19</li><li id="quest_bar_20">20</li>
+<li id="quest_bar_21">21</li><li id="quest_bar_22">22</li><li id="quest_bar_23">23</li><li id="quest_bar_24">24</li><li id="quest_bar_25">25</li>
+<li id="quest_bar_26">26</li><li id="quest_bar_27">27</li><li id="quest_bar_28">28</li><li id="quest_bar_29">29</li><li id="quest_bar_30">30</li>
+<li id="quest_bar_31">31</li><li id="quest_bar_32">32</li><li id="quest_bar_33">33</li><li id="quest_bar_34">34</li><li id="quest_bar_35">35</li>
+</ul></div>
+<h1 class="my-4">Capítulo 18: Conducción Eficiente <small class="text-muted fs-5">(Examen Local)</small></h1>
+                                        <div class="card" id="quest_1">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        1. Reducir nuestra velocidad manteniendo un cambio puesto, ¿Qué efecto producirá?
+                </h4>
+            
+            
+                            <p>
+                    <i class="fa fa-info-circle fa-2x" aria-hidden="true"></i> <u>Pregunta Multirespuesta</u>                </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/72e5403a8ae8f336479e17cbd3904f97.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1,3</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018177732" class="list-group-item ">
+                            <a href="#">A) Incrementa la capacidad de frenado del vehículo</a>
+                        </li>
+                        <li id="018177712" class="list-group-item ">
+                            <a href="#">B) Corta la inyección de combustible</a>
+                        </li>
+                                                    <li id="018177720" class="list-group-item ">
+                                <a href="#">C) Aumenta el consumo de combustible</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_1">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_2">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        2. ¿Con viento fuerte qué debe hacer para corregir las desviaciones de la trayectoria del vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/d1a7ed583714675a4977baf415a72fe9.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01881911" class="list-group-item ">
+                            <a href="#">A) Sujete el volante con firmeza y gírelo contra el viento.</a>
+                        </li>
+                        <li id="01881930" class="list-group-item ">
+                            <a href="#">B) Sujete el volante con firmeza y gírelo a favor del el viento</a>
+                        </li>
+                                                    <li id="01881920" class="list-group-item ">
+                                <a href="#">C) Suelte el volante y luego girarlo contra el viento</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_2">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_3">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        3. La Conducción Eficiente le llevará a reducir de forma sustancial su consumo de energía, ya que optimizando la forma de conducir se puede ahorrar entre un _______ de combustible.
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/0fb71f78919916a08cc9ad555aa2f672.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018156230" class="list-group-item ">
+                            <a href="#">A) 20 y un 50%.</a>
+                        </li>
+                        <li id="018156211" class="list-group-item ">
+                            <a href="#">B) 10 y un 15%.</a>
+                        </li>
+                                                    <li id="018156220" class="list-group-item ">
+                                <a href="#">C) 5 y un 15%.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_3">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_4">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        4. Si se detiene por más de un minuto, se recomienda:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/1e17992a96ae7a560422ebaefffb74ca.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01881021" class="list-group-item ">
+                            <a href="#">A) Apagar el motor.</a>
+                        </li>
+                        <li id="01881030" class="list-group-item ">
+                            <a href="#">B) Dejarlo en primera, para una salida atenta.</a>
+                        </li>
+                                                    <li id="01881010" class="list-group-item ">
+                                <a href="#">C) Poner neutro.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_4">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_5">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        5. ¿Qué afirmaciones pueden ser perjudiciales para la conducción eficiente?
+                </h4>
+            
+            
+                            <p>
+                    <i class="fa fa-info-circle fa-2x" aria-hidden="true"></i> <u>Pregunta Multirespuesta</u>                </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/af042bed4d96d08083dd72733f69d19c.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1,3</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018177612" class="list-group-item ">
+                            <a href="#">A) Frenar y acelerar repetidas veces.</a>
+                        </li>
+                        <li id="018177620" class="list-group-item ">
+                            <a href="#">B) Llevar marchas altas.</a>
+                        </li>
+                                                    <li id="018177632" class="list-group-item ">
+                                <a href="#">C) Mantener poca distancia con el vehículo que le precede.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_5">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_6">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        6. Cada conductor debe regular el asiento y el respaldo a sus propias características físicas para acomodarse bien. ¿Que postura es incorrecta de conducción?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/6231c761fbea0c835161cce432134c50.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018122910" class="list-group-item ">
+                            <a href="#">A) La distancia del asiento debe permitir pisar el pedal del embrague a fondo, de forma que la pierna quede ligeramente flexionada.</a>
+                        </li>
+                        <li id="018122931" class="list-group-item ">
+                            <a href="#">B) Inclinación del tronco hacia delante.</a>
+                        </li>
+                                                    <li id="018122920" class="list-group-item ">
+                                <a href="#">C) El pie izquierdo debe estar en reposo en el suelo cuando no se utiliza.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_6">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_7">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        7. ¿De qué manera podemos ahorrar combustible?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/3244757f97201ca6554c98eab8f39d27.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018244120" class="list-group-item ">
+                            <a href="#">A) Manejando a mayor velocidad.</a>
+                        </li>
+                        <li id="018244130" class="list-group-item ">
+                            <a href="#">B) Usando combustible de bajo octanaje.</a>
+                        </li>
+                                                    <li id="018244111" class="list-group-item ">
+                                <a href="#">C) Usando adecuadamente la caja de cambios.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_7">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_8">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        8. Al subir una cuesta en un cambio de velocidad no adecuado se produce:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/de7582e699eac04e1c088f99620ac413.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="0187510" class="list-group-item ">
+                            <a href="#">A) Falla en el sistema de frenos.</a>
+                        </li>
+                        <li id="0187531" class="list-group-item ">
+                            <a href="#">B) Exceso de consumo de combustible.</a>
+                        </li>
+                                                    <li id="0187520" class="list-group-item ">
+                                <a href="#">C) Falla en la caja de cambios.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_8">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_9">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        9. Cuando el neumático tiene menos aire que el necesario, ¿qué sucede?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/4216d1681efce82a37e3bc8c9609f703.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01881420" class="list-group-item ">
+                            <a href="#">A) La dirección tiende a ser más liviana.</a>
+                        </li>
+                        <li id="01881411" class="list-group-item ">
+                            <a href="#">B) Exige más trabajo poder mover el vehículo.</a>
+                        </li>
+                                                    <li id="01881430" class="list-group-item ">
+                                <a href="#">C) Pierde la adherencia.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_9">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_10">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        10. ¿En cuál de las siguientes formas de frenado usted puede ahorrar combustible?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/3d5d3faafbb5940d9b3ace56332f093e.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018177830" class="list-group-item ">
+                            <a href="#">A) Frenando fuertemente</a>
+                        </li>
+                        <li id="018177820" class="list-group-item ">
+                            <a href="#">B) Frenando a último minuto.</a>
+                        </li>
+                                                    <li id="018177811" class="list-group-item ">
+                                <a href="#">C) Si programa su frenado.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_10">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_11">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        11. Si caen gotas de agua por el tubo de escape después de un arranque en frío, significa que ...
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/b86d40fc31d0bbc9075691b155bf92a5.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01872310" class="list-group-item ">
+                            <a href="#">A) La culata está agrietada.</a>
+                        </li>
+                        <li id="01872331" class="list-group-item ">
+                            <a href="#">B) No hay avería. Es el vapor de agua que llevan los humos, que se condensa.</a>
+                        </li>
+                                                    <li id="01872320" class="list-group-item ">
+                                <a href="#">C) La junta de culata está quemada o deteriorada.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_11">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_12">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        12. Mientras más carga haya en el vehículo, mayor es la fuerza que se debe hacer para moverlo.
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/e97eaf35b723b07e3ea4c81142c95a0c.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">12</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018156711" class="list-group-item ">
+                            <a href="#">A) Verdadero</a>
+                        </li>
+                        <li id="018156720" class="list-group-item ">
+                            <a href="#">B) Falso</a>
+                        </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_12">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_13">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        13. ¿Cómo ud puede contribuir a un mejor medio ambiente al conducir?
+                </h4>
+            
+            
+                            <p>
+                    <i class="fa fa-info-circle fa-2x" aria-hidden="true"></i> <u>Pregunta Multirespuesta</u>                </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/f8aa6105add0dc1986ec85768851d012.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1,2,3,4</div>
+                <div class="d-none order_answer">1342</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01878514" class="list-group-item ">
+                            <a href="#">A) Acelerando suavemente</a>
+                        </li>
+                        <li id="01878534" class="list-group-item ">
+                            <a href="#">B) Aprovechando la velocidad del auto, dejándolo rodar más.</a>
+                        </li>
+                                                    <li id="01878544" class="list-group-item ">
+                                <a href="#">C) Evitando vías congestionadas.</a>
+                            </li>
+                                                                            <li id="01878524" class="list-group-item ">
+                                <a href="#">D) No frenando sin necesidad.</a>
+                            </li>
+                                                                    </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_13">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_14">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        14. Aumentan el consumo, y por lo tanto la contaminación:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/d1d3af4145df92654dbcad2b645f15c9.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018124530" class="list-group-item ">
+                            <a href="#">A) Salir en la marcha adecuada, sin mantener el embrague presionado por tiempo prolongado, y sin acelerar bruscamente.</a>
+                        </li>
+                        <li id="018124510" class="list-group-item ">
+                            <a href="#">B) Llenado de combustible</a>
+                        </li>
+                                                    <li id="018124521" class="list-group-item ">
+                                <a href="#">C) Un mantenimiento deficiente (lubricación inadecuada, presión baja de los neumáticos, etc.).</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_14">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_15">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        15. En términos de conducción eficiente, mantener una distancia prudente con el vehículo de adelante le permitirá:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/8e8242c7b0628ba2ab45519bab2e2502.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018237321" class="list-group-item ">
+                            <a href="#">A) Evitar el acelerar y frenar constantemente</a>
+                        </li>
+                        <li id="018237310" class="list-group-item ">
+                            <a href="#">B) Contar con mayor tiempo para manipular la radio del vehículo</a>
+                        </li>
+                                                    <li id="018237330" class="list-group-item ">
+                                <a href="#">C) Mirar la patente del vehículo que va adelante</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_15">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_16">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        16. Para una conducción eficiente, abrir las ventanas en lugar de conectar el aire acondicionado...
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/0021f2898ba41e8b639cdaad3f3a79f5.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018198521" class="list-group-item ">
+                            <a href="#">A) Es una medida de ahorro equivocada por que se gasta mas combustible.</a>
+                        </li>
+                        <li id="018198510" class="list-group-item ">
+                            <a href="#">B) Ahorra combustible</a>
+                        </li>
+                                                    <li id="018198530" class="list-group-item ">
+                                <a href="#">C) Es mejor para mantenerse despierto.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_16">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_17">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        17. ¿Que significa que un neumático este "re-dibujado"?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/dcb89ec42fd7edee51aaae517a8a355d.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018165330" class="list-group-item ">
+                            <a href="#">A) Que muestra alteraciones en su indice de carga.</a>
+                        </li>
+                        <li id="018165321" class="list-group-item ">
+                            <a href="#">B) Que evidencie profundizaciones de los surcos en la banda de rodamiento.</a>
+                        </li>
+                                                    <li id="018165310" class="list-group-item ">
+                                <a href="#">C) Que haya perdido sus condiciones de adherencia el pavimento.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_17">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_18">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        18. ¿Qué puede provocar manejar en horas de alta congestión vehicular?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/1fa7876d365d4a23ff8421d38580a8ea.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01897511" class="list-group-item ">
+                            <a href="#">A) Frenar y acelerar</a>
+                        </li>
+                        <li id="01897530" class="list-group-item ">
+                            <a href="#">B) Acelera y girar continuamente</a>
+                        </li>
+                                                    <li id="01897520" class="list-group-item ">
+                                <a href="#">C) Frenar</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_18">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_19">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        19. Una conducción eficiente sirve para:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/3576f85df3be0e21404b41ee5af09bce.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018156011" class="list-group-item ">
+                            <a href="#">A) Reducir el consumo de combustible y ademas para reducir la contaminación y evitar siniestros.</a>
+                        </li>
+                        <li id="018156020" class="list-group-item ">
+                            <a href="#">B) Aumentar la contaminación.</a>
+                        </li>
+                                                    <li id="018156030" class="list-group-item ">
+                                <a href="#">C) Solo evitar siniestros.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_19">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_20">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        20. Son medidas de ahorro equivocadas:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/dc90087522333663aae75a1bf9e7ac88.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018124420" class="list-group-item ">
+                            <a href="#">A) Realizar el mantenimiento del vehículo según el kilometraje</a>
+                        </li>
+                        <li id="018124411" class="list-group-item ">
+                            <a href="#">B) Bajar pendientes en punto muerto (sin meter ninguna marcha) o sin contacto (porque puede bloquearse la dirección y dejan de funcionar otros sistemas como los frenos).</a>
+                        </li>
+                                                    <li id="018124430" class="list-group-item ">
+                                <a href="#">C) Frenar con cuidado y con la anticipación suficiente para aprovechar las inercias y hacerlo con suavidad.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_20">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_21">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        21. Dióxido de carbono produce:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/7a7edfc380cedb94b4cf4a704516829d.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018156411" class="list-group-item ">
+                            <a href="#">A) El efecto invernadero</a>
+                        </li>
+                        <li id="018156430" class="list-group-item ">
+                            <a href="#">B) Cáncer</a>
+                        </li>
+                                                    <li id="018156420" class="list-group-item ">
+                                <a href="#">C) Lluvia ácida</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_21">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_22">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        22. Que provoca un sobreviraje:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/1afe3d8b3d11991f369a9b527f5bb3b2.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018127830" class="list-group-item ">
+                            <a href="#">A) El sobreviraje casi siempre es provocado por el estado de la direccion</a>
+                        </li>
+                        <li id="018127820" class="list-group-item ">
+                            <a href="#">B) El sobreviraje casi siempre es provocado por las condiciones climaticas</a>
+                        </li>
+                                                    <li id="018127811" class="list-group-item ">
+                                <a href="#">C) El sobreviraje casi siempre es provocado por el conductor</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_22">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_23">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        23. ¿Cuál de estas afirmaciones NO ayuda a la conducción eficiente?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/20cd665801f55bc491dbefd8a93c8e37.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01881231" class="list-group-item ">
+                            <a href="#">A) Encender el motor pisando el acelerador</a>
+                        </li>
+                        <li id="01881210" class="list-group-item ">
+                            <a href="#">B) Se debe tener la presión de los neumáticos en óptimas condiciones</a>
+                        </li>
+                                                    <li id="01881220" class="list-group-item ">
+                                <a href="#">C) Un filtro de aire que esté en óptimas condiciones</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_23">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_24">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        24. ¿Qué se gana con la conducción eficiente?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/54f4564ef1783ac9d98746bc45714c1b.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018219910" class="list-group-item ">
+                            <a href="#">A) Reducción de costos en peaje.</a>
+                        </li>
+                        <li id="018219921" class="list-group-item ">
+                            <a href="#">B) Menos gastos en mantenimiento.</a>
+                        </li>
+                                                    <li id="018219930" class="list-group-item ">
+                                <a href="#">C) Menor seguridad.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_24">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_25">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        25. ¿Cuál afirmación es verdadera en relación al consumo del combustible de un motor?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/134e72db9d8151d31bc083d70ebec47c.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018229031" class="list-group-item ">
+                            <a href="#">A) Un motor exigido a mayores revoluciones tendrá un mayor consumo de combustible. Es por ello que se recomienda mantener las revoluciones en rangos relativamente bajos.</a>
+                        </li>
+                        <li id="018229020" class="list-group-item ">
+                            <a href="#">B) Un motor exigido a mayores revoluciones tendrá un igual consumo de combustible. Es por ello que se recomienda mantener las revoluciones en rangos relativamente bajos.</a>
+                        </li>
+                                                    <li id="018229010" class="list-group-item ">
+                                <a href="#">C) Un motor exigido a mayores revoluciones tendrá un menor consumo de combustible. Es por ello que se recomienda mantener las revoluciones en rangos relativamente altos.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_25">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_26">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        26. ¿Cuál es la base para una conducción eficiente?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/8694de1b95c6ec7c6a002f4a89e83d35.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018177911" class="list-group-item ">
+                            <a href="#">A) Practicar una conducción segura.</a>
+                        </li>
+                        <li id="018177920" class="list-group-item ">
+                            <a href="#">B) El problema de los siniestros de tránsito.</a>
+                        </li>
+                                                    <li id="018177930" class="list-group-item ">
+                                <a href="#">C) Conducción en circunstancias especiales.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_26">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_27">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        27. La forma de conducir tiene gran importancia en las emisiones de gases contaminantes que destruyen nuestro medio ambiente y son nocivos para la salud. ¿De qué manera un conductor no contribuye a un mejor medio ambiente?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/881fc4a676a4a5927239d54286abf605.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">231</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018231020" class="list-group-item ">
+                            <a href="#">A) Moderando el uso del aire acondicionado</a>
+                        </li>
+                        <li id="018231031" class="list-group-item ">
+                            <a href="#">B) Manteniendo el motor en ralentí</a>
+                        </li>
+                                                    <li id="018231010" class="list-group-item ">
+                                <a href="#">C) Parando el motor cuando vaya a estar detenido un rato largo</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_27">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_28">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        28. ¿Qué acción de las siguientes incrementa el consumo de combustible?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/237f14085294e34be3736cacb99d1443.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">123</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018332711" class="list-group-item ">
+                            <a href="#">A) Presionar el acelerador al dar arranque al motor.</a>
+                        </li>
+                        <li id="018332720" class="list-group-item ">
+                            <a href="#">B) No presionar el acelerador al dar arranque al motor.</a>
+                        </li>
+                                                    <li id="018332730" class="list-group-item ">
+                                <a href="#">C) Presionar el embrague al dar arranque al motor.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_28">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_29">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        29. Circular con las ventanillas bajadas ¿modifica la aerodinámica del vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/346d8fe43b34bf77e54b9c03b64f4475.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">321</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018250530" class="list-group-item ">
+                            <a href="#">A) Sí, reduciendo el consumo de combustible</a>
+                        </li>
+                        <li id="018250520" class="list-group-item ">
+                            <a href="#">B) No, y tampoco influye en el consumo de combustible</a>
+                        </li>
+                                                    <li id="018250511" class="list-group-item ">
+                                <a href="#">C) Si, incrementando el consumo de combustible</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_29">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_30">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        30. ¿En cuánto incrementa el gasto de combustible el uso de aire acondicionado en marcha?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/d36149615e3093acfa89e30b315040bb.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">312</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01898130" class="list-group-item ">
+                            <a href="#">A) 30% de lo normal, llegando incluso al 50% en situaciones de uso máximo.</a>
+                        </li>
+                        <li id="01898111" class="list-group-item ">
+                            <a href="#">B) 10% de lo normal, llegando incluso al 20% en situaciones de uso máximo.</a>
+                        </li>
+                                                    <li id="01898120" class="list-group-item ">
+                                <a href="#">C) 1% de lo normal, llegando incluso al 10% en situaciones de uso máximo.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_30">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_31">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        31. ¿En cuánto aumenta el consumo de combustible con una caja portaequipajes?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/b220398daf50d1a2682be525d48b3f25.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">3</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01897410" class="list-group-item ">
+                            <a href="#">A) Por sobre un 50% en carretera.</a>
+                        </li>
+                        <li id="01897431" class="list-group-item ">
+                            <a href="#">B) Por sobre un 20% en carretera.</a>
+                        </li>
+                                                    <li id="01897420" class="list-group-item ">
+                                <a href="#">C) Por sobre un 40% en carretera.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_31">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_32">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        32. ¿Es necesario accionar el acelerador al dar arranque el vehiculo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/79d83f64f895f32d70bb23ebfbaad9de.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">2</div>
+                <div class="d-none order_answer">12</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="01897910" class="list-group-item ">
+                            <a href="#">A) Verdadero</a>
+                        </li>
+                        <li id="01897921" class="list-group-item ">
+                            <a href="#">B) Falso</a>
+                        </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_32">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_33">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        33. ¿Influye el comportamiento del conductor en el consumo de combustible de un vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/33b5f44135e17b0286f91e63afe02b30.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018206711" class="list-group-item ">
+                            <a href="#">A) Sí.</a>
+                        </li>
+                        <li id="018206730" class="list-group-item ">
+                            <a href="#">B) No, el consumo sólo depende de la carga del vehículo.</a>
+                        </li>
+                                                    <li id="018206720" class="list-group-item ">
+                                <a href="#">C) No, el consumo depende únicamente de la cilindrada del motor.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_33">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_34">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        34. Un conductor se encuentra detenido en su vehículo debido a una congestión muy grande ¿Es conveniente parar el motor del vehículo?
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/4fbc912c517c5483a4b8d529ddb12bb0.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">132</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018184911" class="list-group-item ">
+                            <a href="#">A) Sí, porque disminuye el consumo de combustible y la contaminación.</a>
+                        </li>
+                        <li id="018184930" class="list-group-item ">
+                            <a href="#">B) Es indiferente, dado que no influye en el consumo de combustible.</a>
+                        </li>
+                                                    <li id="018184920" class="list-group-item ">
+                                <a href="#">C) No, porque al ser una detención momentánea, el gasto es mayor.</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_34">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                                            <div class="card" id="quest_35">
+                    <div class="card-body">
+                        <div class="row">
+    
+    <div class="col-lg-8 col-xl-7">
+        <div class="row mb-2">
+                            <h4>                        
+                                        35. Lo primero que se debe considerar para tener una conducción eficiente es:
+                </h4>
+            
+            
+                            <p>
+                                    </p>
+            
+                            <div class="col-md-4 col-sm-5 col-lg-5">
+
+                    
+                                                    <div class="watermarked watermarked_cl">
+                                <img class="img-fluid" src="img/692c01fbbf03910859eda695447ecb10.jpg" />
+                            </div>
+                                            
+                                                                        
+                                            
+
+                </div>
+            
+            <div class="col-md-8 col-sm-7 col-lg-7">
+                <div class="d-none option_correct">1</div>
+                <div class="d-none order_answer">213</div>
+                                    <ul class="list-group test_simple mb-2">
+                        <li id="018156620" class="list-group-item ">
+                            <a href="#">A) Realizar un mantenimiento al vehiculo</a>
+                        </li>
+                        <li id="018156611" class="list-group-item ">
+                            <a href="#">B) Planificar la ruta y salir con tiempo</a>
+                        </li>
+                                                    <li id="018156630" class="list-group-item ">
+                                <a href="#">C) Verificar las condiciones climaticas</a>
+                            </li>
+                                                                                            </ul>
+                                                </div>
+
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-xl-5">
+                                <div style="display:none" id="preguntale_35">
+                <a href="javascript:void(0)"  class="btn-laura btn btn-raised btn-warning" >Ver explicación</a>
+            </div>
+        
+            </div>
+
+</div>                    </div>
+                </div>
+
+                
+                                            
+            <div class="text-end mb-2">
+                <input type="hidden" value="1" id="status_role" />
+<div class="text-center mb-5">
+  <button id="clic" class="btn btn-primary btn-lg">Corregir Examen</button>
+</div>
+</div>
+<div class="modal fade" id="result-modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Resultado del Examen</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body" id="result-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary" onclick="location.reload()">Repetir</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="vendor/jquery.min.js"></script>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script>
+$(document).on("click", ".test_simple li", function(e) {
+  e.preventDefault();
+  $(this).closest(".test_simple").find("li").removeClass("active");
+  $(this).addClass("active");
+});
+function corregir_test(modeOrStep) {
+  var all = (modeOrStep === "all");
+  var start = all ? 1 : modeOrStep;
+  var end   = all ? 35 : modeOrStep;
+  var aciertos = 0, fallos = 0;
+  for (var q = start; q <= end; q++) {
+    var $quest = $("#quest_" + q + " .test_simple > li");
+    var selectedVal = 0, correctVal = 0, totalCorrect = 0;
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      if (val > 0) { correctVal = val; totalCorrect++; }
+    });
+    $quest.each(function() {
+      var val = parseInt(this.id.slice(-1));
+      var $li = $(this);
+      var msg = "";
+      if ($li.hasClass("active")) {
+        if (val === 0) { $li.addClass("failq"); msg = "<span class=\"badge bg-danger msg_test\">Incorrecta</span>"; }
+        else { $li.addClass("passq"); selectedVal = val; msg = "<span class=\"badge bg-success msg_test\">Correcta</span>"; }
+      } else {
+        if (val === 0) {}
+        else if (val > 1) { $li.addClass("warq"); msg = "<span class=\"badge bg-warning text-dark msg_test\">Te olvidaste</span>"; }
+        else { $li.addClass("passq"); msg = "<span class=\"badge bg-success msg_test\">Correcta</span>"; }
+      }
+      if (msg && !$li.find(".msg_test").length) $li.append(msg);
+    });
+    if (selectedVal === correctVal && correctVal > 0) {
+      $("#quest_bar_" + q).addClass("passq");
+      aciertos += (totalCorrect > 1 ? 2 : 1);
+    } else {
+      $("#quest_bar_" + q).addClass("failq");
+      fallos++;
+    }
+  }
+  if (!all) return false;
+  var pct = Math.round((aciertos / 35) * 100);
+  var passed = aciertos >= 24;
+  $("#result-body").html("<p><strong>Aciertos:</strong> " + aciertos + " / 35 (" + pct + "%)</p>" +
+    "<p><strong>Fallos:</strong> " + fallos + "</p>" +
+    "<p class=\"fw-bold " + (passed ? "text-success" : "text-danger") + "\">" + (passed ? "APROBADO" : "REPROBADO") + "</p>");
+  new bootstrap.Modal(document.getElementById("result-modal")).show();
+  $("#clic").hide();
+}
+$("#clic").on("click", function() { corregir_test("all"); });
+</script>
+</body>
+</html>
